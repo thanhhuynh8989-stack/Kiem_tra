@@ -1,0 +1,873 @@
+{
+  "examId": "exam_oojmwiag",
+  "title": "ENG330_De_Trac_Nghiem_01-v6",
+  "durationMinutes": 45,
+  "createdBy": "Chau",
+  "createdAt": "2026-11-27T01:40:54.254Z",
+  "questions": [
+    {
+      "id": "q_1",
+      "stem": "_______s deal with specific tasks.",
+      "options": [
+        "trade contractor",
+        "supplier",
+        "architect",
+        "civil engineer"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_2",
+      "stem": "Civil engineers also work with quantity surveyors; however, in this case they are usually commissioned by the client and merely function as a _______.",
+      "options": [
+        "trade contractor",
+        "consultant",
+        "site manager",
+        "general contractor"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_3",
+      "stem": "The team consists of a _______, three roofers and a plumber.",
+      "options": [
+        "architect",
+        "subcontractor",
+        "site manager",
+        "structural engineer"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_4",
+      "stem": "Well, right now I'm working on a new _______.",
+      "options": [
+        "land development",
+        "infrastructure sector",
+        "road construction",
+        "housing development"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_5",
+      "stem": "I have completed _______ of several rooms. These prints produce three dimensional images because lines are drawn at thirty degree angles.",
+      "options": [
+        "exploded views",
+        "schematic",
+        "oblique drawings",
+        "isometric drawings"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_6",
+      "stem": "A _______ shows where an imaginary cut was made to obtain a section-view drawing.",
+      "options": [
+        "cutting-plane line",
+        "extension line",
+        "hidden line",
+        "dimension line"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_7",
+      "stem": "Add all sides to calculate the _______.",
+      "options": [
+        "scale",
+        "geometry",
+        "perimeter",
+        "dimensions"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_8",
+      "stem": "The most basic line is the _______. It is a heavy, solid line that shows the shape of an object.",
+      "options": [
+        "dimension line",
+        "extension line",
+        "hidden line",
+        "object line"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_9",
+      "stem": "Although most buildings have a rectangle or square shape, the Coliseum is an _______, or oval.",
+      "options": [
+        "pentagon",
+        "ellipse",
+        "triangle",
+        "pyramid"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_10",
+      "stem": "The cross-section of a _______ is also circular in shape, but the longitudinal section is shaped like a triangle.",
+      "options": [
+        "ellipse",
+        "cone",
+        "vaults",
+        "vaulted ceilings"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_11",
+      "stem": "Divide the numerator and the denominator to _______ a fraction.",
+      "options": [
+        "subtract",
+        "reduce",
+        "divide",
+        "multiply"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_12",
+      "stem": "A circle is cut in half by its _______.",
+      "options": [
+        "radius",
+        "imperial measurements",
+        "web thickness",
+        "diameter"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_13",
+      "stem": "A _______ is a three-dimensional object. Its cross-section is circular in shape, and its longitudinal section is rectangular in shape.",
+      "options": [
+        "rectangle",
+        "square",
+        "cylinder",
+        "pyramid"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_14",
+      "stem": "Oh, _______ create more space. They make rooms look bigger.",
+      "options": [
+        "vaulted ceilings",
+        "sphere",
+        "semi-circle",
+        "vaults"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_15",
+      "stem": "_______: to increase a number to a greater whole number, often ending in zero.",
+      "options": [
+        "divide",
+        "multiply",
+        "round up",
+        "convert"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_16",
+      "stem": "Sand is a common _______.",
+      "options": [
+        "cement paste",
+        "fine aggregate",
+        "coarse aggregate",
+        "air entrainment"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_17",
+      "stem": "_______: The amount of water in an aggregate.",
+      "options": [
+        "true slump",
+        "water: cement ratio",
+        "Gradation",
+        "Moisture Test"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_18",
+      "stem": "_______ and timber are natural materials, used by man since ancient times.",
+      "options": [
+        "gypsum",
+        "Stone",
+        "clinker",
+        "Limestone"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_19",
+      "stem": "We could save money by getting _______ instead of porcelain tiles.",
+      "options": [
+        "Stone",
+        "mortar",
+        "ceramic tiles",
+        "Limestone"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_20",
+      "stem": "Large stones or chunks of rock are examples of _______.",
+      "options": [
+        "coarse aggregate",
+        "air entrainment",
+        "steel rebars",
+        "fine aggregate"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_21",
+      "stem": "We even provide _______ to most types of concrete. The additional voids it creates help your concrete set perfectly.",
+      "options": [
+        "fine aggregate",
+        "air entrainment",
+        "coarse aggregate",
+        "cement paste"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_22",
+      "stem": "Concrete includes Portland cement mixed with sand, _______ and water, which makes it resistant to cracking.",
+      "options": [
+        "mortar",
+        "clinker",
+        "porcelain tiles",
+        "gravel"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_23",
+      "stem": "Compared to conventional concrete buildings, steel buildings offer a longer _______.",
+      "options": [
+        "lifetime",
+        "shrinking",
+        "flexibility",
+        "corrosion"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_24",
+      "stem": "_______: The strength of aggregate used in concrete mixes.",
+      "options": [
+        "Moisture Test",
+        "Colorimetric Test",
+        "Soundness",
+        "Slump Test"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_25",
+      "stem": "The most common type of cement is _______, which is the basic ingredient of concrete and mortar.",
+      "options": [
+        "Limestone",
+        "timber",
+        "porcelain tiles",
+        "Portland cement"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_26",
+      "stem": "_______ is the least dense type of concrete that can still support a load.",
+      "options": [
+        "Lightweight concrete",
+        "Insulating concrete",
+        "cinder concrete",
+        "Heavyweight concrete"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_27",
+      "stem": "_______ is the densest type of concrete.",
+      "options": [
+        "Heavyweight concrete",
+        "cinder concrete",
+        "Insulating concrete",
+        "Lightweight concrete"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_28",
+      "stem": "A high amount of moisture may require a lower _______ to produce a strong mix.",
+      "options": [
+        "collapse",
+        "water: cement ratio",
+        "Specific Gravity",
+        "Soundness"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_29",
+      "stem": "Water can be absorbed into the material, causing it to _______, which can compromise the strength.",
+      "options": [
+        "soil erosion",
+        "rot and mould",
+        "fire hazard",
+        "lifetime"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_30",
+      "stem": "Steel is _______ to corrosion, rusting and general deterioration.",
+      "options": [
+        "resistant",
+        "flammable",
+        "pre-fabricated",
+        "combustible"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_31",
+      "stem": "If the soil contains more clay, then a _______ or friction plus bearing pile is the best choice.",
+      "options": [
+        "footing",
+        "stem wall",
+        "pier",
+        "friction pile"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_32",
+      "stem": "Last, a _______ has a series of horizontal beams that contain reinforcing steel.",
+      "options": [
+        "one-way joist slab",
+        "one-way solid slab",
+        "post-tensioned",
+        "two-way flat plate slab"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_33",
+      "stem": "These plates will hold the _______ of the frame in place, with girders connecting between them.",
+      "options": [
+        "columns",
+        "bearing plates",
+        "member",
+        "section shape"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_34",
+      "stem": "When drilling holes, pay attention to the standard _______ and gauge distances for that structural shape.",
+      "options": [
+        "pitch",
+        "fillet welds",
+        "gauge",
+        "groove weld"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_35",
+      "stem": "Running _______ through concrete, and then tightening and anchoring them after curing creates a strong post-tensioned floor.",
+      "options": [
+        "beam-and-slab",
+        "tendons",
+        "one-way solid slab",
+        "drop panels"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_36",
+      "stem": "A standard _______ floor has concrete slabs supported by concrete beams.",
+      "options": [
+        "drop panels",
+        "beam-and-slab",
+        "tendons",
+        "cross-braced"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_37",
+      "stem": "Floors consist of a _______ for support and a floor covering used to give a good walking surface.",
+      "options": [
+        "retaining walls",
+        "non loadbearing",
+        "floor covering",
+        "subfloor"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_38",
+      "stem": "Running tendons through concrete, and then tightening and anchoring them after curing creates a strong _______ floor.",
+      "options": [
+        "post-tensioned",
+        "beam-and-slab",
+        "cross-braced",
+        "tendons"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_39",
+      "stem": "Exterior _______ carry ceiling, roof or upper floor loads to the foundation.",
+      "options": [
+        "retaining walls",
+        "underfloor heating",
+        "non loadbearing",
+        "loadbearing walls"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_40",
+      "stem": "Some bearing walls are inside buildings: they support _______ at mid span and transfer loads down to the foundation.",
+      "options": [
+        "subfloor",
+        "plumbing",
+        "joists",
+        "non loadbearing"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_41",
+      "stem": "A _______ floor has load-bearing steel running in two directions.",
+      "options": [
+        "two-way solid slab",
+        "two-way flat plate slab",
+        "post-tensioned",
+        "construction joints"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_42",
+      "stem": "Workers use a _______ to drive the piles into the ground.",
+      "options": [
+        "frost heave",
+        "bearing pile",
+        "pile driver",
+        "friction pile"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_43",
+      "stem": "A concrete post formed by pouring concrete into a drilled hole is a _______.",
+      "options": [
+        "bedrock",
+        "caissons",
+        "scour",
+        "pier"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_44",
+      "stem": "Geotechnical engineers design foundations to ensure that they have an adequate load capacity with limited _______.",
+      "options": [
+        "footing",
+        "settlement",
+        "pile driver",
+        "pier"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_45",
+      "stem": "It is also important to consider _______ (when water in the ground freezes and forms ice lenses).\nII. ĐỌC HIỂU\nFoundations are structures that transfer weights from walls and columns to the ground. There are two main types: shallow foundations, usually embedded one metre into the soil, and deep foundations, embedded further for very large design loads, poor shallow soil, or site constraints such as property lines. Geotechnical engineers design foundations to ensure adequate load capacity with limited settlement while considering scour, when flowing water removes soil, and frost heave, when water freezes. Shallow foundations include several options for residential structures. A monolithic foundation pours the floor slab and foundation all at once, extending deeper beneath loadbearing walls. Spread foundations use stem walls over wide footings to protect structural walls from ground moisture and insects. In coastal areas prone to flooding, builders often select foundation piers with grade beams, which support loadbearing walls while providing a crawl space below the house. Quality foundations prevent buildings from shifting or cracking when ground temperatures change.",
+      "options": [
+        "sheet piles",
+        "caissons",
+        "frost heave",
+        "pile driver"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_46",
+      "stem": "Why do builders in coastal areas often choose foundation piers with grade beams?",
+      "options": [
+        "They eliminate the need for geotechnical load capacity calculations",
+        "They provide a crawl space below the house to protect against flooding",
+        "They allow the floor slab and foundation to be poured all at once",
+        "They embed the structure deeply into bedrock below the frost line"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_47",
+      "stem": "Which issue occurs when flowing water removes supporting soil from around a foundation?",
+      "options": [
+        "Frost heave",
+        "Scour",
+        "Thermal shift",
+        "Soil swell"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    },
+    {
+      "id": "q_48",
+      "stem": "Viết lại câu Tiếng Anh có thông tin trả lời 02 câu hỏi trên và dịch sang Tiếng Việt\nANSWER KEY – TEST 01 (ENG330)\nComplete answer key for Test 01 (45 multiple-choice questions, 4 options A–D across Units 1–5).\nQ#UnitKeyCorrect Term (English)Vietnamese Meaning1Unit 1Atrade contractorNhà thầu chuyên biệt2Unit 1BconsultantTư vấn viên3Unit 1Csite managerChỉ huy trưởng công trường4Unit 1Dhousing developmentKhu phát triển nhà ở5Unit 2Disometric drawingsHình chiếu trục đo 3D6Unit 2Acutting-plane lineĐường mặt phẳng cắt7Unit 2CperimeterChu vi8Unit 2Dobject lineNét thấy9Unit 3BellipseHình elip10Unit 3BconeHình nón11Unit 3BreduceRút gọn phân số12Unit 3DdiameterĐường kính13Unit 3CcylinderHình trụ tròn14Unit 3Avaulted ceilingsTrần vòm cong15Unit 3Cround upLàm tròn lên16Unit 4Bfine aggregateCốt liệu nhỏ17Unit 4DMoisture TestThí nghiệm độ ẩm cốt liệu18Unit 4BStoneĐá tự nhiên19Unit 4Cceramic tilesGạch gốm men20Unit 4Acoarse aggregateCốt liệu lớn21Unit 4Bair entrainmentPhụ gia cuốn khí22Unit 4DgravelSỏi cuội23Unit 4AlifetimeTuổi thọ công trình24Unit 4CSoundnessĐộ bền thời tiết của cốt liệu25Unit 4DPortland cementXi măng Poóc-lăng26Unit 4ALightweight concreteBê tông nhẹ27Unit 4AHeavyweight concreteBê tông nặng28Unit 4Bwater: cement ratioTỷ lệ nước / xi măng29Unit 4Brot and mouldMục nát và nấm mốc30Unit 4AresistantChống chịu tốt31Unit 5Dfriction pileCọc ma sát32Unit 5Aone-way joist slabSàn sườn 1 phương33Unit 5AcolumnsCột chịu lực34Unit 5ApitchBước bu-lông35Unit 5BtendonsCáp dự ứng lực36Unit 5Bbeam-and-slabHệ dầm sàn bê tông37Unit 5DsubfloorLớp sàn lót thô38Unit 5Apost-tensionedDự ứng lực căng sau39Unit 5Dloadbearing wallsTường chịu lực40Unit 5CjoistsDầm phụ / Xà gồ sàn41Unit 5Atwo-way solid slabBản sàn kê 2 phương42Unit 5Cpile driverMáy đóng cọc43Unit 5DpierTrụ móng44Unit 5BsettlementĐộ lún nền móng45Unit 5Cfrost heaveTrồi đất do đóng băng",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 0,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "📄 Bóc tách thủ công bằng Code thuần. Hãy chỉnh sửa hoặc bấm nút bên dưới để nhờ AI phân tích."
+      }
+    }
+  ]
+}
