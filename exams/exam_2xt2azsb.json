@@ -1,0 +1,369 @@
+{
+  "examId": "exam_2xt2azsb",
+  "title": "Thực hành SHĐC_Bài 4",
+  "durationMinutes": 20,
+  "createdBy": "thanh",
+  "createdAt": "2026-11-29T00:32:44.723Z",
+  "questions": [
+    {
+      "id": "q_1",
+      "stem": "Sự khác biệt cơ bản nhất về đối tượng di chuyển và chiều vận chuyển giữa hiện tượng Khuếch tán và Thẩm thấu qua màng bán thấm là gì?",
+      "options": [
+        "Khuếch tán là sự di chuyển của chất hòa tan từ nơi có nồng độ chất tan cao đến nơi thấp; Thẩm thấu là sự di chuyển của phân tử nước (dung môi) từ nơi có nồng độ nước cao (nồng độ chất tan thấp) đến nơi có nồng độ nước thấp (nồng độ chất tan cao)",
+        "Khuếch tán cần tiêu tốn năng lượng ATP còn thẩm thấu không tiêu tốn năng lượng ATP",
+        "Thẩm thấu là sự di chuyển của các ion tích điện lớn qua lớp phospholipid kép, còn khuếch tán là sự di chuyển của nước",
+        "Thẩm thấu đẩy phân tử nước đi từ vùng ưu trương sang vùng nhược trương"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_2",
+      "stem": "Yếu tố nào về tính chất hóa học của phân tử quyết định khả năng đi qua lớp kép phospholipid của màng tế bào dễ dàng nhất bằng khuếch tán đơn giản?",
+      "options": [
+        "Các ion tích điện mạnh (Na⁺, K⁺, Cl⁻) và phân tử ưa nước kích thước lớn",
+        "Phân tử không tích điện, kích thước nhỏ và hòa tan được trong lipid (như O₂, CO₂)",
+        "Các đại phân tử protein và polysaccharide có khối lượng lớn",
+        "Các phân tử hòa tan tốt trong nước nhưng hoàn toàn không tan trong lipid"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_3",
+      "stem": "Phát biểu nào sau đây ĐÚNG về vận chuyển thụ động và các yếu tố ảnh hưởng đến tốc độ khuếch tán qua màng tế bào?",
+      "options": [
+        "Khi chênh lệch nồng độ giữa hai bên màng bằng 0, các phân tử chất tan ngừng chuyển động hoàn toàn",
+        "Vận chuyển có trung gian (qua kênh/chất mang) thuộc vận chuyển chủ động nên luôn tiêu tốn ATP",
+        "Vận chuyển thụ động không tiêu phí năng lượng ATP; tốc độ phụ thuộc vào chênh lệch (gradient) nồng độ, kích thước phân tử và tính chất hòa tan/tích điện của phân tử",
+        "Kích thước phân tử càng lớn thì động năng càng cao nên khuếch tán qua màng càng nhanh"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_4",
+      "stem": "Dựa vào áp suất thẩm thấu (ASTT) của dung dịch bên ngoài so với dịch nội bào, quy luật nào sau đây là CHÍNH XÁC?",
+      "options": [
+        "Môi trường đẳng trương làm ngừng hoàn toàn mọi sự trao đổi phân tử nước qua màng sinh chất",
+        "Môi trường nhược trương có nồng độ chất tan cao hơn bên trong tế bào nên ASTT ngoại bào > ASTT tế bào",
+        "Môi trường ưu trương có thế nước cao hơn bên trong tế bào nên nước đi từ ngoài vào trong tế bào",
+        "Môi trường ưu trương có ASTT ngoại bào > ASTT tế bào; môi trường nhược trương có ASTT ngoại bào < ASTT tế bào; môi trường đẳng trương có ASTT ngoại bào = ASTT tế bào"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": false,
+        "note": "✅ Giữ nguyên từ bản gốc, AI không tác động."
+      }
+    },
+    {
+      "id": "q_5",
+      "stem": "Nguyên tắc tổng quát quyết định chiều di chuyển ròng của các phân tử nước qua màng sinh chất là gì?",
+      "options": [
+        "Nước luôn thẩm thấu từ vùng nhược trương (nồng độ chất tan thấp, nồng độ nước cao) sang vùng ưu trương (nồng độ chất tan cao, nồng độ nước thấp)",
+        "Nước luôn thẩm thấu từ nơi có áp suất thẩm thấu cao sang nơi có áp suất thẩm thấu thấp",
+        "Nước chỉ đi từ môi trường bên ngoài vào trong tế bào mà không bao giờ đi theo chiều ngược lại",
+        "Nước di chuyển nhờ bơm protein tiêu tốn ATP kéo phân tử nước ngược chiều gradient"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_6",
+      "stem": "Khi đặt tế bào biểu bì vảy hành tím vào dung dịch muối NaCl 10% (môi trường ưu trương), hiện tượng gì sẽ xảy ra?",
+      "options": [
+        "Nước từ dung dịch NaCl 10% tràn ồ ạt vào không bào làm tế bào trương phồng và vỡ tung",
+        "Nước từ không bào và tế bào chất thẩm thấu ra ngoài, làm giảm thể tích khối nguyên sinh chất khiến màng sinh chất tách dần khỏi thành cellulose (hiện tượng co nguyên sinh)",
+        "Cả thành cellulose lẫn màng sinh chất đều co rúm và nhăn nheo lại như hình răng cưa",
+        "Màng sinh chất trương lên ép chặt vào thành tế bào tạo sức trương cực đại"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_7",
+      "stem": "Trong quá trình tế bào thực vật mất nước tăng dần ở môi trường ưu trương, các giai đoạn co nguyên sinh diễn ra theo trình tự nào?",
+      "options": [
+        "Co nguyên sinh lõm → Co nguyên sinh góc → Tan bào thực vật",
+        "Co nguyên sinh lồi → Co nguyên sinh lõm → Co nguyên sinh góc",
+        "Co nguyên sinh góc (màng tách khỏi các góc tế bào) → Co nguyên sinh lõm (tách ở một số đoạn tạo vết lõm) → Co nguyên sinh lồi (tách hoàn toàn và co tròn thành khối lồi)",
+        "Phản co nguyên sinh → Co nguyên sinh lồi → Co nguyên sinh góc"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_8",
+      "stem": "Sau khi tế bào biểu bì hành tím đã co nguyên sinh trong NaCl 10%, nếu rút hết dung dịch muối và nhỏ nước cất vào tiêu bản thì hiện tượng gì xảy ra và vì sao?",
+      "options": [
+        "Không có bất kỳ sự thay đổi nào vì quá trình co nguyên sinh là không thể đảo ngược",
+        "Tế bào tiếp tục co nguyên sinh mạnh hơn cho đến khi khối nguyên sinh chất tiêu biến hoàn toàn",
+        "Tế bào hút nước quá mức làm vỡ thành cellulose và giải phóng dịch màu tím ra ngoài",
+        "Hiện tượng phản co nguyên sinh: nước cất (nhược trương) thẩm thấu ngược vào trong tế bào, làm không bào và khối nguyên sinh chất trương rộng dần trở lại trạng thái bình thường ban đầu"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": false,
+        "note": "✅ Giữ nguyên từ bản gốc, AI không tác động."
+      }
+    },
+    {
+      "id": "q_9",
+      "stem": "Nếu đem tiêu bản biểu bì hành tím đã co nguyên sinh hơ lên ngọn lửa đèn cồn cho tế bào chết rồi mới nhỏ nước cất vào, hiện tượng phản co nguyên sinh có xảy ra không? Giải thích.",
+      "options": [
+        "Không xảy ra phản co nguyên sinh; vì nhiệt độ cao làm biến tính protein màng, phá hủy tính thấm chọn lọc của màng sinh chất nên tế bào mất khả năng thẩm thấu giữ nước",
+        "Vẫn xảy ra phản co nguyên sinh bình thường vì thành cellulose vẫn còn nguyên vẹn",
+        "Phản co nguyên sinh xảy ra nhanh gấp đôi do nhiệt độ cao làm tăng tốc độ chuyển động của nước",
+        "Tế bào bị vỡ tung ngay lập tức vì thành cellulose bị nhiệt làm giòn"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_10",
+      "stem": "Trong thí nghiệm với biểu bì vảy hành tím, dấu hiệu trực quan nào dưới kính hiển vi giúp nhận biết rõ nhất tế bào đang co nguyên sinh?",
+      "options": [
+        "Màu hồng tím lan đều khắp toàn bộ diện tích bên trong khung thành tế bào hình chữ nhật",
+        "Vùng dịch bào màu hồng tím (chứa sắc tố anthocyanin trong không bào) thu nhỏ gọn lại thành các khối tách rời khỏi vách ngăn tế bào, để lộ khoảng sáng trống giữa màng và thành",
+        "Các tế bào chuyển sang hình đĩa lõm hai mặt và xếp chồng lên nhau như đồng xu",
+        "Tế bào mất hoàn toàn màu hồng tím và biến mất khung thành tế bào"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_11",
+      "stem": "Trong thí nghiệm quan sát tế bào máu ếch, dung dịch NaCl 0,6% đóng vai trò là môi trường gì và tế bào hồng cầu ếch có trạng thái như thế nào?",
+      "options": [
+        "Môi trường nhược trương; hồng cầu ếch hút nước trương phồng và vỡ tan",
+        "Môi trường ưu trương; hồng cầu ếch mất nước và co nhăn nheo lại",
+        "Môi trường đẳng trương; lượng nước đi vào và đi ra khỏi tế bào cân bằng nhau nên thể tích và hình dạng hồng cầu duy trì ổn định",
+        "Môi trường gây co nguyên sinh góc làm màng sinh chất tách khỏi thành tế bào hồng cầu"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_12",
+      "stem": "Khi nhỏ dung dịch NaCl 10% vào giọt máu ếch (hoặc hồng cầu người), hiện tượng gì xảy ra và cơ chế của nó là gì?",
+      "options": [
+        "Hiện tượng phản co nguyên sinh: hồng cầu phồng to trở lại hình đĩa lõm hai mặt",
+        "Hiện tượng tan bào (hemolysis): NaCl 10% tràn vào làm hồng cầu phình to và vỡ màng",
+        "Hiện tượng co nguyên sinh: màng sinh chất tách rời khỏi lớp vỏ cellulose bên ngoài",
+        "Hiện tượng teo bào (crenation): NaCl 10% là môi trường ưu trương làm nước từ trong hồng cầu thẩm thấu ra ngoài, khiến tế bào mất nước, co rút và nhăn nheo lại"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": false,
+        "note": "✅ Giữ nguyên từ bản gốc, AI không tác động."
+      }
+    },
+    {
+      "id": "q_13",
+      "stem": "Khi đặt hồng cầu vào nước cất (môi trường nhược trương), hiện tượng tan bào (hemolysis) xảy ra như thế nào?",
+      "options": [
+        "Nước từ bên ngoài thẩm thấu ồ ạt vào bên trong hồng cầu làm tế bào trương phồng lên quá giới hạn chịu đựng của màng sinh chất và bị vỡ ra",
+        "Nước từ hồng cầu thoát ra ngoài làm màng tế bào co rúm lại thành hình gai nhọn",
+        "Hồng cầu hút nước căng tròn nhưng không bao giờ bị vỡ nhờ hệ thống khung xương tế bào giữ lại",
+        "Các phân tử muối từ bên trong hồng cầu khuếch tán ra ngoài làm tế bào xẹp xuống"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_14",
+      "stem": "Vì sao cùng đặt trong môi trường nhược trương (nước cất), tế bào hồng cầu động vật bị vỡ (tan bào) còn tế bào biểu bì thực vật thì không bị vỡ?",
+      "options": [
+        "Vì màng sinh chất của tế bào thực vật hoàn toàn không cho nước thấm qua",
+        "Vì tế bào thực vật có thành tế bào cellulose vững chắc bao bọc bên ngoài tạo lực cản chống lại sự trương nước quá mức, còn tế bào động vật không có thành tế bào",
+        "Vì tế bào thực vật có bơm ATP chủ động bơm hết nước thừa ra ngoài ngay lập tức",
+        "Vì nồng độ chất tan bên trong tế bào thực vật luôn bằng 0"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_15",
+      "stem": "Trong thí nghiệm quan sát hiện tượng co và phản co nguyên sinh trên biểu bì hành tím, vì sao người ta dùng giấy thấm đặt ở một mép lamen trong khi nhỏ dung dịch ở mép đối diện?",
+      "options": [
+        "Để nhuộm màu hồng tím cho thành cellulose của tế bào hành",
+        "Để làm khô hoàn toàn tiêu bản nhằm quan sát tế bào ở trạng thái mất nước ngoài không khí",
+        "Để tạo dòng chảy mao dẫn hút hết dung dịch cũ ra và kéo dung dịch mới (NaCl 10% hoặc nước cất) tràn vào ngập đều mẫu vật mà không cần nhấc lamen lên",
+        "Để loại bỏ toàn bộ lớp biểu bì hành ra khỏi lam kính"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_16",
+      "stem": "Khi làm tiêu bản quan sát hiện tượng teo bào và tan bào ở tế bào máu động vật, tại sao cần thực hiện quan sát ngay trong 5 phút đầu và chỉ lấy một chấm máu thật ít?",
+      "options": [
+        "Vì lấy nhiều máu sẽ làm dung dịch nước cất chuyển sang môi trường ưu trương",
+        "Vì sau 5 phút dung dịch NaCl 0,6% sẽ tự động biến thành dung dịch NaCl 10%",
+        "Vì tế bào máu ếch có khả năng phân chia nguyên phân sau 5 phút làm tăng gấp đôi số lượng",
+        "Vì sự thay đổi hình thái (teo bào hoặc vỡ tan bào) diễn ra rất nhanh ngay khi tiếp xúc dung dịch, và lấy ít máu giúp các tế bào phân bố rời rạc, không chồng chất lên nhau nên dễ quan sát"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": false,
+        "note": "✅ Giữ nguyên từ bản gốc, AI không tác động."
+      }
+    },
+    {
+      "id": "q_17",
+      "stem": "Một bệnh nhân bị mất nước nặng cần truyền dịch tĩnh mạch. Nếu nhân viên y tế truyền nhầm nước cất tinh khiết thay vì nước muối sinh lý (NaCl 0,9%), hậu quả nguy hiểm nào sẽ xảy ra với hồng cầu của bệnh nhân?",
+      "options": [
+        "Nước cất tạo môi trường nhược trương làm nước thẩm thấu ồ ạt vào hồng cầu gây trương phồng và vỡ hàng loạt (tan máu/tan bào)",
+        "Hồng cầu bị mất nước nhanh chóng và co rút lại (teo bào) do nước cất có tính ưu trương",
+        "Hồng cầu xảy ra hiện tượng co nguyên sinh tách màng khỏi thành tế bào",
+        "Hồng cầu hoàn toàn không bị ảnh hưởng vì nước cất là dung dịch đẳng trương với máu người"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_18",
+      "stem": "Khi ngâm rau sống (xà lách, rau muống chẻ) vào nước muối quá đặc trong thời gian dài, rau bị héo mềm rũ xuống. Cơ chế sinh học của hiện tượng này là gì?",
+      "options": [
+        "Nước muối đặc làm vỡ toàn bộ thành cellulose của tế bào rau gây tan bào",
+        "Nước muối đặc tạo môi trường ưu trương rút nước từ không bào của các tế bào rau ra ngoài gây co nguyên sinh, làm mất sức trương của tế bào nên cọng rau bị mềm héo",
+        "Các phân tử muối kích thước lớn phá hủy nhân tế bào khiến rau ngừng quang hợp",
+        "Nước muối đặc là môi trường nhược trương làm nước tràn vào tế bào rau quá nhiều"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_19",
+      "stem": "Cặp đối chiếu nào sau đây tóm tắt ĐÚNG phản ứng của tế bào Thực vật và tế bào Động vật trong 3 loại môi trường?",
+      "options": [
+        "Ưu trương: Cả hai đều vỡ tế bào | Nhược trương: Cả hai đều teo bào và co nguyên sinh",
+        "Ưu trương: Thực vật tan bào / Động vật trương nước | Nhược trương: Thực vật co nguyên sinh / Động vật teo bào",
+        "Ưu trương: Thực vật co nguyên sinh / Động vật teo bào | Đẳng trương: Cả hai giữ nguyên hình dạng | Nhược trương: Thực vật trương nước (không vỡ) / Động vật tan bào (vỡ)",
+        "Ưu trương: Thực vật teo bào / Động vật co nguyên sinh | Nhược trương: Cả hai đều duy trì thể tích cố định"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_20",
+      "stem": "Ngoài việc khuếch tán chậm trực tiếp qua lớp phospholipid kép, các phân tử nước di chuyển nhanh qua màng tế bào chủ yếu thông qua cấu trúc đặc hiệu nào?",
+      "options": [
+        "Hệ thống khung xương protein nằm ở mặt trong dịch nội bào",
+        "Các chuỗi carbohydrate gắn trên glycolipid ở mặt ngoài màng sinh chất",
+        "Các phân tử cholesterol xen kẽ giữa các đuôi acid béo",
+        "Kênh protein xuyên màng chuyên biệt cho nước gọi là Aquaporin (kênh dẫn nước)"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": false,
+        "note": "✅ Giữ nguyên từ bản gốc, AI không tác động."
+      }
+    }
+  ]
+}
