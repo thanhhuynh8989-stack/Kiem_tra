@@ -1,0 +1,369 @@
+{
+  "examId": "exam_jk9nfrm0",
+  "title": "Thực hành SHĐC_Bài 5",
+  "durationMinutes": 20,
+  "createdBy": "thanh",
+  "createdAt": "2026-12-02T00:34:41.425Z",
+  "questions": [
+    {
+      "id": "q_1",
+      "stem": "Sự kiện nào sau đây xảy ra ở pha S của kì trung gian nhưng không làm thay đổi số lượng nhiễm sắc thể (NST) trong nhân tế bào?",
+      "options": [
+        "Nhân đôi DNA tạo thành các NST kép gồm 2 crômatit dính nhau ở tâm động.",
+        "Tách đôi tâm động để chuẩn bị phân li đồng đều về hai cực tế bào.",
+        "Co xoắn cực đại các sợi nhiễm sắc để thuận lợi cho sự phân li.",
+        "Tổng hợp các protein histone và phân chia trung thể về hai cực."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_2",
+      "stem": "Nếu một tế bào sinh dưỡng vượt qua điểm kiểm soát G2/M trong điều kiện DNA bị đứt gãy chưa được sửa chữa, hậu quả trực tiếp nhất là gì?",
+      "options": [
+        "Phát sinh đột biến cấu trúc hoặc số lượng NST ở các tế bào con.",
+        "Tế bào dừng vĩnh viễn ở pha G0 và không bao giờ phân chia nữa.",
+        "Quá trình nhân đôi DNA bị ức chế hoàn toàn ở thế hệ tế bào sau.",
+        "Thoi phân bào không thể hình thành do thiếu hụt các vi ống."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_3",
+      "stem": "Đặc điểm nào giúp phân biệt tế bào đang ở pha G2 với tế bào đang ở pha G1 của cùng một chu kì tế bào?",
+      "options": [
+        "Hàm lượng DNA trong nhân gấp đôi và mỗi NST ở trạng thái kép.",
+        "Số lượng NST trong nhân tăng gấp đôi và màng nhân đã tiêu biến.",
+        "Các NST bắt đầu đóng xoắn và xuất hiện thoi phân bào hoàn chỉnh.",
+        "Kích thước tế bào nhỏ hơn và các bào quan chưa được nhân đôi."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_4",
+      "stem": "Trong nguyên phân, sự kiện trọng tâm nào sau đây diễn ra ở kì đầu?",
+      "options": [
+        "NST kép bắt đầu co xoắn, màng nhân tiêu biến và thoi phân bào hình thành.",
+        "NST kép co xoắn cực đại và xếp thành một hàng trên mặt phẳng xích đạo.",
+        "Các crômatit tách nhau ở tâm động và di chuyển về hai cực của tế bào.",
+        "NST tháo xoắn trở về dạng sợi mảnh và màng nhân tái lập quanh hai nhân mới."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_5",
+      "stem": "Tại sao các nhà di truyền học thường chọn tế bào đang ở kì giữa của nguyên phân để quan sát hình thái và đếm số lượng NST?",
+      "options": [
+        "Vì NST kép co xoắn cực đại, có hình dạng đặc trưng và nằm gọn trên một mặt phẳng.",
+        "Vì các NST đơn đã tách rời hoàn toàn nên dễ đếm chính xác từng chiếc một.",
+        "Vì màng nhân đã tái tạo giúp cố định vị trí các NST ở trung tâm tế bào.",
+        "Vì đây là thời điểm duy nhất các NST tương đồng bắt cặp thành từng đôi."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_6",
+      "stem": "Cơ chế nào quyết định sự phân chia đồng đều vật chất di truyền cho hai tế bào con ở kì sau của nguyên phân?",
+      "options": [
+        "Từng NST kép tách nhau ở tâm động thành 2 NST đơn và phân li về hai cực.",
+        "Các cặp NST kép tương đồng tách nhau ra và phân li độc lập về hai cực.",
+        "Màng nhân phân chia làm đôi trước khi các NST di chuyển về hai cực.",
+        "Các NST đơn nhân đôi ngay tại tâm động rồi tách về hai phía đối diện."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_7",
+      "stem": "Xét một tế bào lưỡng bội (2n = 8) đang ở kì cuối của nguyên phân (khi tế bào chất chưa phân chia xong). Trạng thái và số lượng NST trong toàn bộ tế bào này là:",
+      "options": [
+        "16 NST đơn chia đều thành hai nhóm (mỗi cực 8 NST đơn) đang tháo xoắn.",
+        "8 NST kép chia đều thành hai nhóm (mỗi cực 4 NST kép) đang tháo xoắn.",
+        "8 NST đơn chia đều thành hai nhóm (mỗi cực 4 NST đơn) co xoắn cực đại.",
+        "16 NST kép tập trung ở hai cực trước khi màng nhân mới hình thành."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_8",
+      "stem": "Sự khác biệt cơ bản giữa quá trình phân chia tế bào chất ở tế bào thực vật và tế bào động vật là gì?",
+      "options": [
+        "Tế bào thực vật hình thành vách ngăn từ trung tâm ra ngoài nhờ túi tiết bộ máy Golgi.",
+        "Tế bào thực vật thắt eo màng sinh chất từ ngoài vào trong nhờ vòng sợi actin.",
+        "Tế bào thực vật phân chia tế bào chất diễn ra trước khi phân chia nhân.",
+        "Tế bào thực vật tạo ra hai tế bào con có kích thước luôn chênh lệch nhau."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_9",
+      "stem": "Nếu dùng hóa chất colchicine ức chế sự hình thành thoi phân bào ở tế bào lưỡng bội (2n) đang chuẩn bị bước vào nguyên phân, kết quả sẽ tạo ra tế bào có bộ NST là:",
+      "options": [
+        "4n (tế bào tứ bội) do NST đã nhân đôi và tách tâm động nhưng không phân li.",
+        "n (tế bào đơn bội) do các NST bị tiêu biến một nửa khi không có thoi phân bào.",
+        "2n + 1 (thể ba) do chỉ có một cặp NST không bám được vào vi ống thoi phân bào.",
+        "2n (tế bào lưỡng bội bình thường) vì thoi phân bào không ảnh hưởng đến chia nhân."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_10",
+      "stem": "Thứ tự đúng về sự biến đổi trạng thái NST qua các kì: Kì trung gian (G2) → Kì giữa → Kì sau → Kì cuối của nguyên phân là:",
+      "options": [
+        "Kép tháo xoắn → Kép co xoắn cực đại → Đơn co xoắn → Đơn tháo xoắn.",
+        "Đơn tháo xoắn → Kép co xoắn cực đại → Kép phân li → Đơn tháo xoắn.",
+        "Kép tháo xoắn → Đơn co xoắn cực đại → Đơn phân li → Kép tháo xoắn.",
+        "Kép co xoắn → Kép tháo xoắn cực đại → Đơn co xoắn → Đơn tháo xoắn."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_11",
+      "stem": "Trong quá trình nguyên phân bình thường, số lượng crômatit của một tế bào lưỡng bội (2n = 24) ở kì giữa và kì sau lần lượt là:",
+      "options": [
+        "48 và 0.",
+        "24 và 48.",
+        "48 và 48.",
+        "24 và 24."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_12",
+      "stem": "Cơ chế nào đảm bảo hai tế bào con sinh ra qua nguyên phân có bộ NST giống hệt nhau và giống hệt tế bào mẹ ban đầu?",
+      "options": [
+        "Sự nhân đôi NST ở kì trung gian kết hợp với sự phân li đồng đều các crômatit ở kì sau.",
+        "Sự tiếp hợp và trao đổi chéo giữa các crômatit không chị em ở kì đầu.",
+        "Sự phân li độc lập của các cặp NST kép tương đồng về hai cực ở kì sau.",
+        "Sự nhân đôi DNA diễn ra đồng thời với sự phân chia tế bào chất ở kì cuối."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_13",
+      "stem": "Đối với các loài sinh vật nhân thực sinh sản vô tính (như cây khoai tây mọc mầm từ củ, trùng roi phân đôi), nguyên phân đóng vai trò là:",
+      "options": [
+        "Cơ chế sinh sản tạo ra các cá thể mới giữ nguyên đặc tính di truyền của cơ thể mẹ.",
+        "Cơ chế tạo ra nguồn biến dị tổ hợp phong phú giúp loài thích nghi môi trường.",
+        "Quá trình làm giảm một nửa bộ NST để duy trì ổn định bộ NST qua các thế hệ.",
+        "Bước đệm bắt buộc trước khi xảy ra quá trình thụ tinh tạo hợp tử."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_14",
+      "stem": "Phát biểu nào sau đây đúng khi nói về vai trò của nguyên phân ở cơ thể người trưởng thành?",
+      "options": [
+        "Thay thế các tế bào già, tế bào chết và hàn gắn các mô bị tổn thương.",
+        "Tạo ra các giao tử đơn bội (n) phục vụ cho quá trình sinh sản hữu tính.",
+        "Làm tăng không ngừng kích thước của tất cả các cơ quan suốt đời.",
+        "Tái tổ hợp vật chất di truyền giữa các NST có nguồn gốc từ bố và mẹ."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_15",
+      "stem": "Điểm khác biệt cốt lõi về cách sắp xếp NST ở kì giữa nguyên phân và kì giữa giảm phân I là gì?",
+      "options": [
+        "Nguyên phân xếp 1 hàng NST kép; giảm phân I xếp 2 hàng NST kép tương đồng.",
+        "Nguyên phân xếp 1 hàng NST đơn; giảm phân I xếp 2 hàng NST đơn tương đồng.",
+        "Nguyên phân có sự bắt cặp tương đồng; giảm phân I các NST xếp ngẫu nhiên.",
+        "Nguyên phân NST co xoắn cực đại; giảm phân I NST vẫn ở dạng sợi mảnh."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_16",
+      "stem": "Sự kiện đặc trưng nào chỉ xảy ra trong giảm phân mà không bao giờ xuất hiện ở nguyên phân bình thường?",
+      "options": [
+        "Tiếp hợp và trao đổi chéo giữa các crômatit khác nguồn gốc trong cặp tương đồng.",
+        "Nhân đôi DNA và trung thể trước khi tế bào bước vào phân chia nhân.",
+        "Sự co xoắn cực đại của NST kép tại mặt phẳng xích đạo của thoi phân bào.",
+        "Sự phân li của các NST đơn về hai cực tế bào nhờ sự co rút của thoi phân bào."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_17",
+      "stem": "Điểm giống nhau về diễn biến của kì sau nguyên phân và kì sau giảm phân II là gì?",
+      "options": [
+        "Các NST kép tách nhau ở tâm động thành các NST đơn và phân li về hai cực.",
+        "Các cặp NST kép tương đồng tách nhau ra và phân li độc lập về hai cực.",
+        "Số lượng NST trong mỗi tế bào tại thời điểm đó đều bằng 4n NST đơn.",
+        "Màng nhân tái xuất hiện đồng thời với sự phân chia tế bào chất."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_18",
+      "stem": "Xét trên một tế bào sinh dưỡng (2n) nguyên phân 1 lần và một tế bào sinh dục chín (2n) giảm phân bình thường, so sánh nào sau đây đúng?",
+      "options": [
+        "Nguyên phân: 1 lần nhân đôi DNA, tạo 2 tế bào (2n); Giảm phân: 1 lần nhân đôi DNA, tạo 4 tế bào (n).",
+        "Nguyên phân: 1 lần nhân đôi DNA, tạo 2 tế bào (2n); Giảm phân: 2 lần nhân đôi DNA, tạo 4 tế bào (n).",
+        "Nguyên phân: 2 lần nhân đôi DNA, tạo 4 tế bào (2n); Giảm phân: 1 lần nhân đôi DNA, tạo 2 tế bào (n).",
+        "Nguyên phân: 1 lần nhân đôi DNA, tạo 2 tế bào (n); Giảm phân: 1 lần nhân đôi DNA, tạo 4 tế bào (2n)."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_19",
+      "stem": "Tại sao giảm phân tạo ra các tế bào con có vật chất di truyền đa dạng, còn nguyên phân tạo ra các tế bào con đồng nhất về mặt di truyền?",
+      "options": [
+        "Do giảm phân có trao đổi chéo ở kì đầu I và phân li độc lập các cặp tương đồng ở kì sau I.",
+        "Do giảm phân có hai lần nhân đôi DNA nên làm tăng tần số phát sinh đột biến gene.",
+        "Do nguyên phân không sử dụng thoi phân bào nên NST không bị xáo trộn vị trí.",
+        "Do giảm phân diễn ra ở tế bào sinh dưỡng còn nguyên phân chỉ diễn ra ở tế bào sinh dục."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_20",
+      "stem": "Khi quan sát một tế bào của loài lưỡng bội (2n = 16) dưới kính hiển vi, người ta đếm được có 8 NST kép đang xếp thành một hàng trên mặt phẳng xích đạo. Tế bào này đang ở:",
+      "options": [
+        "Kì giữa của giảm phân II.",
+        "Kì giữa của nguyên phân.",
+        "Kì giữa của giảm phân I.",
+        "Kì sau của nguyên phân."
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    }
+  ]
+}
