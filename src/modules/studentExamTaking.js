@@ -40,6 +40,61 @@ function shuffleArray(arr) {
   return array;
 }
 
+function applyWatermarkOverlay(wrapperEl, username, fullName, examId) {
+  if (!wrapperEl) return;
+
+  wrapperEl.style.position = 'relative';
+  wrapperEl.style.isolation = 'isolate';
+  wrapperEl.style.overflow = 'hidden';
+
+  const oldWm = wrapperEl.querySelector('.student-identity-watermark');
+  if (oldWm) oldWm.remove();
+
+  const canvas = document.createElement('canvas');
+  canvas.width = 300;
+  canvas.height = 170;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.save();
+  ctx.translate(canvas.width / 2, canvas.height / 2);
+  ctx.rotate((-24 * Math.PI) / 180);
+
+  ctx.font = '700 13px Arial, sans-serif';
+  ctx.fillStyle = 'rgba(30, 41, 59, 0.22)';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  const line1 = `${username} - ${fullName || username}`;
+  const line2 = `Đề: ${examId}`;
+  ctx.fillText(line1, 0, -9);
+  ctx.fillText(line2, 0, 11);
+  ctx.restore();
+
+  const dataUrl = canvas.toDataURL('image/png');
+
+  const wmLayer = document.createElement('div');
+  wmLayer.className = 'student-identity-watermark';
+  wmLayer.setAttribute('aria-hidden', 'true');
+  Object.assign(wmLayer.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    right: '0',
+    bottom: '0',
+    width: '100%',
+    height: '100%',
+    backgroundImage: `url("${dataUrl}")`,
+    backgroundRepeat: 'repeat',
+    pointerEvents: 'none',
+    userSelect: 'none',
+    zIndex: '9999'
+  });
+
+  wrapperEl.appendChild(wmLayer);
+}
+
 export const ExamDraftManager = {
   getDraftKey(username, examId) {
     const cleanId = String(examId || '')
@@ -285,32 +340,6 @@ export async function handleStartTakeExam(examId, examCode = '') {
   }
 }
 
-function buildStudentWatermarkPng(username, fullName, examId) {
-  const canvas = document.createElement('canvas');
-  canvas.width = 340;
-  canvas.height = 200;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return '';
-
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-  ctx.save();
-  ctx.translate(canvas.width / 2, canvas.height / 2);
-  ctx.rotate((-24 * Math.PI) / 180);
-
-  ctx.font = '700 13px Arial, sans-serif';
-  ctx.fillStyle = 'rgba(15, 23, 42, 0.14)';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-
-  const line1 = `${username} - ${fullName || username}`;
-  const line2 = `Đề: ${examId}`;
-  ctx.fillText(line1, 0, -9);
-  ctx.fillText(line2, 0, 11);
-  ctx.restore();
-
-  return `url("${canvas.toDataURL('image/png')}")`;
-}
-
 export function renderTakeExamScreen(
   examId,
   fileName,
@@ -326,7 +355,6 @@ export function renderTakeExamScreen(
   const username = getLoggedInUsername();
   const loggedUser = getLoggedInUser() || {};
   const fullName = loggedUser.fullName || loggedUser.name || username;
-  const watermarkBg = buildStudentWatermarkPng(username, fullName, examId);
 
   let currentAnswers = { ...savedAnswers };
   let remainingSeconds = totalSeconds;
@@ -336,9 +364,6 @@ export function renderTakeExamScreen(
 
   container.innerHTML = `
     <div class="exam-prevent-select" style="position:relative; background:#fff; border-radius:10px; padding:16px; border:1px solid var(--border); overflow:hidden;">
-      <!-- Lớp Watermark định danh phủ TRÊN CÙNG toàn khung thi -->
-      <div aria-hidden="true" style="position:absolute; inset:0; background-image:${watermarkBg}; background-repeat:repeat; pointer-events:none; user-select:none; z-index:999;"></div>
-
       <!-- Thanh tiêu đề & Đồng hồ -->
       <div style="position:relative; z-index:20; background:#0f172a; color:#fff; padding:10px 16px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; box-shadow:0 4px 6px -1px rgba(0,0,0,0.1);">
         <div>
@@ -371,6 +396,9 @@ export function renderTakeExamScreen(
       </button>
     </div>
   `;
+
+  const examWrapper = container.querySelector('.exam-prevent-select');
+  applyWatermarkOverlay(examWrapper, username, fullName, examId);
 
   const stageEl = document.getElementById('singleQuestionStage');
   const navGridEl = document.getElementById('examQuestionNavGrid');
@@ -839,14 +867,9 @@ export function renderExamReviewUI(data) {
 
   const wmCode = isLecturerView ? `${viewerCode} (GV)` : (studentCode || viewerCode);
   const wmName = isLecturerView ? viewerName : (studentName || studentCode || viewerName);
-  const reviewWatermarkBg = typeof buildStudentWatermarkPng === 'function'
-    ? buildStudentWatermarkPng(wmCode, wmName, examId)
-    : '';
 
   let html = `
     <div class="exam-prevent-select" style="position:relative; background:#fff; border-radius: 10px; padding: 16px; border:1px solid var(--border, #cbd5e1); margin-top:10px; overflow:hidden;">
-      ${reviewWatermarkBg ? `<div aria-hidden="true" style="position:absolute; inset:0; background-image:${reviewWatermarkBg}; background-repeat:repeat; pointer-events:none; user-select:none; z-index:999;"></div>` : ''}
-
       <div style="position:relative; z-index:20; display: flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap: 12px; margin-bottom:16px; background:#f8fafc; padding: 14px; border-radius:8px; border:1px solid #e2e8f0;">
         <div>
           <h4 style="margin:0 0 4px 0; color:#0f172a; font-size:16px;">📖 Bài làm: ${escapeHtml(fileName)}</h4>
@@ -918,6 +941,10 @@ export function renderExamReviewUI(data) {
   `;
 
   container.innerHTML = html;
+
+  const reviewWrapper = container.querySelector('.exam-prevent-select');
+  applyWatermarkOverlay(reviewWrapper, wmCode, wmName, examId);
+
   if (typeof renderKaTeX === 'function') {
     setTimeout(() => renderKaTeX(container), 50);
   }
