@@ -285,19 +285,30 @@ export async function handleStartTakeExam(examId, examCode = '') {
   }
 }
 
-function buildStudentWatermarkSvg(username, fullName, examId) {
-  const label = `${username} - ${fullName || username} - ${examId}`;
-  const svg = `
-    <svg xmlns="http://www.w3.org/2000/svg" width="320" height="180">
-      <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
-        transform="rotate(-24 160 90)"
-        fill="#0f172a" fill-opacity="0.08"
-        font-family="Arial, sans-serif" font-size="13" font-weight="700">
-        ${label.replace(/[<>&'"]/g, '')}
-      </text>
-    </svg>
-  `.trim();
-  return `url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`;
+function buildStudentWatermarkPng(username, fullName, examId) {
+  const canvas = document.createElement('canvas');
+  canvas.width = 340;
+  canvas.height = 200;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return '';
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.save();
+  ctx.translate(canvas.width / 2, canvas.height / 2);
+  ctx.rotate((-24 * Math.PI) / 180);
+
+  ctx.font = '700 13px Arial, sans-serif';
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.14)';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  const line1 = `${username} - ${fullName || username}`;
+  const line2 = `Đề: ${examId}`;
+  ctx.fillText(line1, 0, -9);
+  ctx.fillText(line2, 0, 11);
+  ctx.restore();
+
+  return `url("${canvas.toDataURL('image/png')}")`;
 }
 
 export function renderTakeExamScreen(
@@ -315,7 +326,7 @@ export function renderTakeExamScreen(
   const username = getLoggedInUsername();
   const loggedUser = getLoggedInUser() || {};
   const fullName = loggedUser.fullName || loggedUser.name || username;
-  const watermarkBg = buildStudentWatermarkSvg(username, fullName, examId);
+  const watermarkBg = buildStudentWatermarkPng(username, fullName, examId);
 
   let currentAnswers = { ...savedAnswers };
   let remainingSeconds = totalSeconds;
@@ -325,8 +336,8 @@ export function renderTakeExamScreen(
 
   container.innerHTML = `
     <div class="exam-prevent-select" style="position:relative; background:#fff; border-radius:10px; padding:16px; border:1px solid var(--border); overflow:hidden;">
-      <!-- Lớp Watermark định danh phủ toàn khung thi -->
-      <div aria-hidden="true" style="position:absolute; inset:0; background-image:${watermarkBg}; background-repeat:repeat; pointer-events:none; z-index:10;"></div>
+      <!-- Lớp Watermark định danh phủ TRÊN CÙNG toàn khung thi -->
+      <div aria-hidden="true" style="position:absolute; inset:0; background-image:${watermarkBg}; background-repeat:repeat; pointer-events:none; user-select:none; z-index:999;"></div>
 
       <!-- Thanh tiêu đề & Đồng hồ -->
       <div style="position:relative; z-index:20; background:#0f172a; color:#fff; padding:10px 16px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; box-shadow:0 4px 6px -1px rgba(0,0,0,0.1);">
@@ -822,9 +833,21 @@ export function renderExamReviewUI(data) {
     ? `window.handleViewExamSubmissions('${escapeHtml(examId)}')`
     : 'window.handleLoadStudentDashboard()';
 
+  const loggedUser = getLoggedInUser() || {};
+  const viewerCode = getLoggedInUsername();
+  const viewerName = loggedUser.fullName || loggedUser.name || viewerCode;
+
+  const wmCode = isLecturerView ? `${viewerCode} (GV)` : (studentCode || viewerCode);
+  const wmName = isLecturerView ? viewerName : (studentName || studentCode || viewerName);
+  const reviewWatermarkBg = typeof buildStudentWatermarkPng === 'function'
+    ? buildStudentWatermarkPng(wmCode, wmName, examId)
+    : '';
+
   let html = `
-    <div style="background:#fff; border-radius: 10px; padding: 16px; border:1px solid var(--border, #cbd5e1); margin-top:10px;">
-      <div style="display: flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap: 12px; margin-bottom:16px; background:#f8fafc; padding: 14px; border-radius:8px; border:1px solid #e2e8f0;">
+    <div class="exam-prevent-select" style="position:relative; background:#fff; border-radius: 10px; padding: 16px; border:1px solid var(--border, #cbd5e1); margin-top:10px; overflow:hidden;">
+      ${reviewWatermarkBg ? `<div aria-hidden="true" style="position:absolute; inset:0; background-image:${reviewWatermarkBg}; background-repeat:repeat; pointer-events:none; user-select:none; z-index:999;"></div>` : ''}
+
+      <div style="position:relative; z-index:20; display: flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap: 12px; margin-bottom:16px; background:#f8fafc; padding: 14px; border-radius:8px; border:1px solid #e2e8f0;">
         <div>
           <h4 style="margin:0 0 4px 0; color:#0f172a; font-size:16px;">📖 Bài làm: ${escapeHtml(fileName)}</h4>
           ${studentCode ? `
@@ -846,7 +869,7 @@ export function renderExamReviewUI(data) {
         </div>
       </div>
 
-      <div>
+      <div style="position:relative; z-index:20;">
         ${questions.map((q, idx) => {
           const qId = String(q.id || (idx + 1));
           const userAnsRaw = studentAnswers[qId] || studentAnswers[idx + 1] || '';
