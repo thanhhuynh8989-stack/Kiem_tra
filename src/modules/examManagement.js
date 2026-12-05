@@ -150,6 +150,8 @@ function renderAssignModalHTML(examId, examTitle, classesList = [], studentsList
   const oldModal = document.getElementById('assignExamModal');
   if (oldModal) oldModal.remove();
 
+  const totalStudents = studentsList.length;
+
   const modalHtml = `
     <div id="assignExamModal" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(15,23,42,0.6); display:flex; align-items:center; justify-content:center; z-index:9999; backdrop-filter:blur(2px);">
       <div style="background:#fff; border-radius:12px; width:90%; max-width:500px; padding:24px; box-shadow:0 20px 25px -5px rgba(0,0,0,0.1); border:1px solid #e2e8f0;">
@@ -173,7 +175,7 @@ function renderAssignModalHTML(examId, examTitle, classesList = [], studentsList
         <div id="assignClassGroup" style="margin-bottom:14px;">
           <label style="display:block; font-size:13px; font-weight:600; color:#334155; margin-bottom:6px;">Chọn Lớp học:</label>
           <select id="assignClassSelect" style="width:100%; padding:8px 12px; border:1px solid #cbd5e1; border-radius:6px; font-size:13px; outline:none;">
-            <option value="ALL">ALL - Tất cả sinh viên toàn trường</option>
+            <option value="ALL">ALL - Tất cả sinh viên thuộc lớp của tôi (${totalStudents} SV)</option>
             ${classesList.map(c => `<option value="${escapeHtml(c)}">Lớp: ${escapeHtml(c)}</option>`).join('')}
           </select>
         </div>
@@ -195,7 +197,7 @@ function renderAssignModalHTML(examId, examTitle, classesList = [], studentsList
             <input type="datetime-local" id="assignStartTime" style="width:100%; padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:12px;">
           </div>
           <div>
-            <label style="display:block; font-size:12px; font-weight:600; color:#334155; margin-bottom:4px;">Hạn chót nộp bài:</label>
+            <label style="display:block; font-size:12px; font-weight:600; color:#334155; margin-bottom:4px;">Hạn chót nộp bài (Đóng đề):</label>
             <input type="datetime-local" id="assignEndTime" style="width:100%; padding:6px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:12px;">
           </div>
         </div>
@@ -229,8 +231,17 @@ export async function submitAssignExam(examId) {
     ? document.getElementById('assignClassSelect').value 
     : document.getElementById('assignStudentSelect').value;
 
-  const startTime = document.getElementById('assignStartTime').value;
-  const endTime = document.getElementById('assignEndTime').value;
+  const rawStartTime = document.getElementById('assignStartTime').value;
+  const rawEndTime = document.getElementById('assignEndTime').value;
+
+  // Chuyển đổi sang Unix Timestamp (ms) chuẩn xác theo múi giờ máy người dùng
+  const startTimeMs = rawStartTime ? new Date(rawStartTime).getTime() : '';
+  const closeTimeMs = rawEndTime ? new Date(rawEndTime).getTime() : '';
+
+  if (startTimeMs && closeTimeMs && closeTimeMs <= startTimeMs) {
+    alert('⚠️ Hạn chót nộp bài (Đóng đề) phải sau Thời gian mở đề!');
+    return;
+  }
 
   showAppLoading(`⏳ Đang lưu giao đề thi [${examId}]...`);
 
@@ -239,15 +250,19 @@ export async function submitAssignExam(examId) {
       examId: examId,
       targetType: targetType,
       targetValue: targetValue,
-      startTime: startTime,
-      endTime: endTime,
+      startTime: startTimeMs,
+      endTime: closeTimeMs,
+      closeTime: closeTimeMs, // Gửi kèm cả closeTime để đồng bộ tên biến
       createdBy: getLoggedInUsername()
     });
 
     hideAppLoading();
 
     if (res && (res.status === 'success' || res.success)) {
-      alert(`🎉 Đã giao đề thi [${examId}] cho ${targetType === 'CLASS' ? 'Lớp ' + targetValue : 'SV ' + targetValue} thành công!`);
+      const targetLabel = targetType === 'CLASS' 
+        ? (targetValue === 'ALL' ? 'Tất cả sinh viên thuộc lớp quản lý' : 'Lớp ' + targetValue)
+        : 'SV ' + targetValue;
+      alert(`🎉 Đã giao đề thi [${examId}] cho ${targetLabel} thành công!`);
       const modal = document.getElementById('assignExamModal');
       if (modal) modal.remove();
     } else {
