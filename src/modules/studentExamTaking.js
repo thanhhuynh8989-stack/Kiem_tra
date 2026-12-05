@@ -142,6 +142,9 @@ export function renderStudentDashboard(exams = []) {
       const isNotStarted = Boolean(ex.isNotStarted || (ex.startTime && nowMs < Number(ex.startTime)));
       const isClosed = Boolean(ex.isClosed || (ex.closeTime && nowMs > Number(ex.closeTime)));
 
+      // Chỉ cho phép xem lại bài khi không có closeTime HOẶC đã qua mốc closeTime
+      const canReviewNow = !ex.closeTime || nowMs > Number(ex.closeTime);
+
       if (ex.wasReset) {
         ExamDraftManager.clearDraft(username, ex.examId);
         ExamDraftManager.clearDraft(username, ex.examCode);
@@ -152,7 +155,11 @@ export function renderStudentDashboard(exams = []) {
 
       let actionButtonHtml = '';
       if (isCompleted) {
-        actionButtonHtml = `<button type="button" onclick="window.handleReviewSubmittedExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:#0d9488; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600;">👁️ Xem lại bài</button>`;
+        if (canReviewNow) {
+          actionButtonHtml = `<button type="button" onclick="window.handleReviewSubmittedExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:#0d9488; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600;">👁️ Xem lại bài</button>`;
+        } else {
+          actionButtonHtml = `<button type="button" disabled title="Chỉ được xem lại bài sau khi kết thúc thời hạn làm bài" style="background:#e2e8f0; color:#475569; border:1px solid #cbd5e1; padding:6px 10px; border-radius:6px; cursor:not-allowed; font-size:11px; font-weight:600;">🔒 Xem lại sau ${formatVnDateTime(ex.closeTime)}</button>`;
+        }
       } else if (isClosed) {
         actionButtonHtml = `<button type="button" disabled style="background:#cbd5e1; color:#475569; border:none; padding:6px 12px; border-radius:6px; cursor:not-allowed; font-size:12px; font-weight:600;">🔒 Đã hết hạn</button>`;
       } else if (isNotStarted) {
@@ -171,8 +178,8 @@ export function renderStudentDashboard(exams = []) {
             ${ex.startTime ? `<div style="font-size:11px; color:#0369a1; margin-top:4px;">🟢 Mở đề: ${formatVnDateTime(ex.startTime)}</div>` : ''}
             ${ex.closeTime ? `<div style="font-size:11px; color:${isClosed ? '#dc2626' : '#b45309'}; font-weight:600; margin-top:2px;">⏰ Hạn chót: ${formatVnDateTime(ex.closeTime)}</div>` : ''}
           </div>
-          <div style="display: flex; justify-content:space-between; align-items:center; border-top:1px solid #f1f5f9; padding-top:8px;">
-            <span style="font-weight:700; color:${hasScore ? '#15803d' : (isClosed ? '#dc2626' : '#94a3b8')}; font-size:13px;">
+          <div style="display: flex; justify-content:space-between; align-items:center; border-top:1px solid #f1f5f9; padding-top:8px; gap:8px;">
+            <span style="font-weight:700; color:${hasScore ? '#15803d' : (isClosed ? '#dc2626' : '#94a3b8')}; font-size:13px; white-space:nowrap;">
               ${hasScore ? `${ex.score}/10` : (isClosed ? 'Quá hạn' : '--')}
             </span>
             ${actionButtonHtml}
@@ -332,7 +339,6 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
     setTimeout(() => renderKaTeX(container), 50);
   }
 
-  // Khởi tạo Module Chống Gian Lận Độc Lập
   activeAntiCheatInstance = new AntiCheatEngine({
     maxViolations: 3,
     gracePeriodMs: 3000,
@@ -555,6 +561,18 @@ export async function handleReviewSubmittedExam(arg1, arg2 = '', arg3 = '') {
     return;
   }
 
+  const isLecturerView = (currentUsername.toLowerCase() !== studentCodeToFetch.toLowerCase());
+
+  // CHẶN SINH VIÊN XEM LẠI BÀI KHI CHƯA HẾT THỜI GIAN ĐÓNG ĐỀ (endTime)
+  if (!isLecturerView) {
+    const cleanCheckId = examId.toLowerCase().replace(/\.json$/i, '').replace(/^exams\//i, '');
+    const meta = cachedStudentExamsMeta[examId] || cachedStudentExamsMeta[cleanCheckId] || {};
+    if (meta.closeTime && Date.now() <= Number(meta.closeTime)) {
+      alert(`🔒 Chưa đến thời điểm được phép xem lại bài!\nBạn chỉ có thể xem lại chi tiết bài làm và đáp án sau ${formatVnDateTime(meta.closeTime)}.`);
+      return;
+    }
+  }
+
   showAppLoading('⏳ Đang tải bài làm đã nộp...');
   try {
     let cleanExamId = String(examId).trim().toLowerCase().replace(/\.json$/i, '').replace(/^exams\//i, '');
@@ -616,7 +634,7 @@ export async function handleReviewSubmittedExam(arg1, arg2 = '', arg3 = '') {
       studentCode: subRes.studentCode || studentCodeToFetch,
       studentName: subRes.studentName || subRes.fullName || studentCodeToFetch,
       studentClass: subRes.studentClass || subRes.className || '',
-      isLecturerView: (currentUsername.toLowerCase() !== studentCodeToFetch.toLowerCase())
+      isLecturerView: isLecturerView
     });
   } catch (err) {
     hideAppLoading();
