@@ -285,60 +285,193 @@ export async function handleStartTakeExam(examId, examCode = '') {
   }
 }
 
-export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedAnswers = {}, totalSeconds = 2700, initialViolationCount = 0, closeTimeMs = null) {
+function buildStudentWatermarkSvg(username, fullName, examId) {
+  const label = `${username} - ${fullName || username} - ${examId}`;
+  const svg = `
+    <svg xmlns="http://www.w3.org/2000/svg" width="320" height="180">
+      <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+        transform="rotate(-24 160 90)"
+        fill="#0f172a" fill-opacity="0.08"
+        font-family="Arial, sans-serif" font-size="13" font-weight="700">
+        ${label.replace(/[<>&'"]/g, '')}
+      </text>
+    </svg>
+  `.trim();
+  return `url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`;
+}
+
+export function renderTakeExamScreen(
+  examId,
+  fileName,
+  shuffledQuestions,
+  savedAnswers = {},
+  totalSeconds = 2700,
+  initialViolationCount = 0,
+  closeTimeMs = null
+) {
   const container = document.getElementById('studentExamContainer');
   if (!container) return;
 
   const username = getLoggedInUsername();
+  const loggedUser = getLoggedInUser() || {};
+  const fullName = loggedUser.fullName || loggedUser.name || username;
+  const watermarkBg = buildStudentWatermarkSvg(username, fullName, examId);
+
   let currentAnswers = { ...savedAnswers };
   let remainingSeconds = totalSeconds;
+  let currentQuestionIndex = 0;
 
   ExamDraftManager.saveDraft(username, examId, currentAnswers, remainingSeconds, shuffledQuestions, initialViolationCount);
 
-  let html = `
-    <div class="exam-prevent-select" style="background:#fff; border-radius: 10px; padding: 16px; border:1px solid var(--border);">
-      <div style="position:sticky; top: 10px; z-index: 100; background:#0f172a; color:#fff; padding: 10px 16px; border-radius:8px; display: flex; justify-content:space-between; align-items:center; margin-bottom: 16px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
+  container.innerHTML = `
+    <div class="exam-prevent-select" style="position:relative; background:#fff; border-radius:10px; padding:16px; border:1px solid var(--border); overflow:hidden;">
+      <!-- Lớp Watermark định danh phủ toàn khung thi -->
+      <div aria-hidden="true" style="position:absolute; inset:0; background-image:${watermarkBg}; background-repeat:repeat; pointer-events:none; z-index:10;"></div>
+
+      <!-- Thanh tiêu đề & Đồng hồ -->
+      <div style="position:relative; z-index:20; background:#0f172a; color:#fff; padding:10px 16px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; box-shadow:0 4px 6px -1px rgba(0,0,0,0.1);">
         <div>
-          <span style="font-weight:600; font-size:14px;">📄 ${escapeHtml(fileName)} <small style="color:#38bdf8; margin-left:8px;">(Đã xáo trộn)</small></span>
+          <span style="font-weight:600; font-size:14px;">📄 ${escapeHtml(fileName)}</span>
+          <div style="font-size:11px; color:#94a3b8; margin-top:2px;">Thí sinh: <strong style="color:#e2e8f0;">${escapeHtml(fullName)} (${escapeHtml(username)})</strong></div>
           ${closeTimeMs ? `<div style="font-size:11px; color:#fbbf24; margin-top:2px;">⚠️ Đóng đề tự động lúc: ${formatVnDateTime(closeTimeMs)}</div>` : ''}
         </div>
-        <div id="examTimerDisplay" style="font-size:16px; font-weight:700; color:#38bdf8;">00:00</div>
+        <div id="examTimerDisplay" style="font-size:18px; font-weight:700; color:#38bdf8; font-variant-numeric:tabular-nums;">00:00</div>
       </div>
-      <div>
-        ${shuffledQuestions.map((q, visualIdx) => {
-          const qId = String(q.qId);
-          const selectedOriginalAns = currentAnswers[qId] || '';
-          return `
-            <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px; padding:14px; margin-bottom:14px;">
-              <strong style="color:#0f172a; font-size:14px;">Câu ${visualIdx + 1}:</strong> ${escapeHtml(q.stem)}
-              <div style="margin-top:10px; display:flex; flex-direction:column; gap:8px;">
-                ${q.shuffledOptions.map((optObj, visualOptIdx) => {
-                  const visualLetter = String.fromCharCode(65 + visualOptIdx);
-                  const isChecked = selectedOriginalAns === optObj.originalLetter;
-                  return `
-                    <label class="exam-option-card" style="border-color:${isChecked ? '#2563eb' : '#cbd5e1'}; background:${isChecked ? '#eff6ff' : '#fff'};">
-                      <input type="radio" name="take_ans_${qId}" value="${optObj.originalLetter}" ${isChecked ? 'checked' : ''}
-                        onchange="window.handleStudentSelectOption('${escapeHtml(examId)}', '${escapeHtml(qId)}', '${optObj.originalLetter}')" style="margin-right:8px;">
-                      <strong style="color:${isChecked ? '#2563eb' : '#475569'};">${visualLetter}.</strong> ${escapeHtml(optObj.text)}
-                    </label>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-          `;
-        }).join('')}
+
+      <!-- Lưới điều hướng nhanh các câu hỏi -->
+      <div id="examQuestionNavGrid" style="position:relative; z-index:20; display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; padding:10px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px;"></div>
+
+      <!-- Khung hiển thị 1 câu hỏi hiện tại -->
+      <div id="singleQuestionStage" style="position:relative; z-index:20; min-height:240px;"></div>
+
+      <!-- Thanh nút chuyển câu & Nộp bài -->
+      <div style="position:relative; z-index:20; display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; padding-top:12px; border-top:1px solid #e2e8f0;">
+        <button type="button" id="btnPrevQuestion" style="background:#64748b; color:#fff; border:none; padding:10px 16px; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer;">
+          ⬅️ Câu trước
+        </button>
+        <span id="questionProgressLabel" style="font-size:13px; font-weight:600; color:#475569;"></span>
+        <button type="button" id="btnNextQuestion" style="background:#2563eb; color:#fff; border:none; padding:10px 16px; border-radius:8px; font-size:13px; font-weight:600; cursor:pointer;">
+          Câu tiếp ➡️
+        </button>
       </div>
-      <button type="button" onclick="window.handleConfirmSubmitExam('${escapeHtml(examId)}', ${shuffledQuestions.length})" style="background:#16a34a; color:#fff; font-size: 15px; font-weight:600; padding: 12px; border:none; border-radius:8px; width: 100%; margin-top:16px; cursor:pointer;">
+
+      <button type="button" onclick="window.handleConfirmSubmitExam('${escapeHtml(examId)}', ${shuffledQuestions.length})" style="position:relative; z-index:20; background:#16a34a; color:#fff; font-size:15px; font-weight:600; padding:12px; border:none; border-radius:8px; width:100%; margin-top:14px; cursor:pointer;">
         📤 Nộp Bài Thi
       </button>
     </div>
   `;
 
-  container.innerHTML = html;
-  if (typeof renderKaTeX === 'function') {
-    setTimeout(() => renderKaTeX(container), 50);
+  const stageEl = document.getElementById('singleQuestionStage');
+  const navGridEl = document.getElementById('examQuestionNavGrid');
+  const btnPrev = document.getElementById('btnPrevQuestion');
+  const btnNext = document.getElementById('btnNextQuestion');
+  const progressLabel = document.getElementById('questionProgressLabel');
+
+  function renderNavGrid() {
+    if (!navGridEl) return;
+    navGridEl.innerHTML = shuffledQuestions.map((q, idx) => {
+      const qId = String(q.qId);
+      const isAnswered = Boolean(currentAnswers[qId]);
+      const isCurrent = idx === currentQuestionIndex;
+
+      let bg = isAnswered ? '#dcfce7' : '#fff';
+      let color = isAnswered ? '#15803d' : '#475569';
+      let border = isCurrent ? '2px solid #2563eb' : (isAnswered ? '1px solid #86efac' : '1px solid #cbd5e1');
+
+      return `
+        <button type="button" data-q-idx="${idx}"
+          style="width:32px; height:32px; border-radius:6px; background:${bg}; color:${color}; border:${border}; font-size:12px; font-weight:700; cursor:pointer;">
+          ${idx + 1}
+        </button>
+      `;
+    }).join('');
+
+    navGridEl.querySelectorAll('button[data-q-idx]').forEach(btn => {
+      btn.onclick = () => {
+        currentQuestionIndex = Number(btn.getAttribute('data-q-idx'));
+        renderSingleQuestion();
+      };
+    });
   }
 
+  function renderSingleQuestion() {
+    const q = shuffledQuestions[currentQuestionIndex];
+    if (!q || !stageEl) return;
+
+    const qId = String(q.qId);
+    const selectedOriginalAns = currentAnswers[qId] || '';
+
+    stageEl.innerHTML = `
+      <div style="background:rgba(248, 250, 252, 0.88); border:1px solid #cbd5e1; border-radius:8px; padding:16px;">
+        <div style="margin-bottom:12px; font-size:15px; line-height:1.55; color:#0f172a;">
+          <strong style="color:#1d4ed8;">Câu ${currentQuestionIndex + 1}/${shuffledQuestions.length}:</strong> ${escapeHtml(q.stem)}
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          ${q.shuffledOptions.map((optObj, visualOptIdx) => {
+            const visualLetter = String.fromCharCode(65 + visualOptIdx);
+            const isChecked = selectedOriginalAns === optObj.originalLetter;
+            return `
+              <label class="exam-option-card" style="display:flex; align-items:flex-start; padding:10px 12px; border-radius:8px; border:1.5px solid ${isChecked ? '#2563eb' : '#cbd5e1'}; background:${isChecked ? 'rgba(239, 246, 255, 0.92)' : 'rgba(255, 255, 255, 0.92)'}; cursor:pointer;">
+                <input type="radio" name="take_ans_${qId}" value="${optObj.originalLetter}" ${isChecked ? 'checked' : ''}
+                  onchange="window.handleStudentSelectOption('${escapeHtml(examId)}', '${escapeHtml(qId)}', '${optObj.originalLetter}')"
+                  style="margin-top:3px; margin-right:10px;">
+                <span style="font-size:14px; color:#1e293b; line-height:1.45;">
+                  <strong style="color:${isChecked ? '#2563eb' : '#475569'};">${visualLetter}.</strong> ${escapeHtml(optObj.text)}
+                </span>
+              </label>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+
+    if (progressLabel) {
+      const answeredCount = Object.keys(currentAnswers).filter(k => currentAnswers[k]).length;
+      progressLabel.innerText = `Đã làm: ${answeredCount}/${shuffledQuestions.length}`;
+    }
+
+    if (btnPrev) {
+      btnPrev.disabled = currentQuestionIndex === 0;
+      btnPrev.style.opacity = currentQuestionIndex === 0 ? '0.45' : '1';
+      btnPrev.style.cursor = currentQuestionIndex === 0 ? 'not-allowed' : 'pointer';
+    }
+
+    if (btnNext) {
+      const isLast = currentQuestionIndex === shuffledQuestions.length - 1;
+      btnNext.disabled = isLast;
+      btnNext.style.opacity = isLast ? '0.45' : '1';
+      btnNext.style.cursor = isLast ? 'not-allowed' : 'pointer';
+    }
+
+    renderNavGrid();
+
+    if (typeof renderKaTeX === 'function') {
+      setTimeout(() => renderKaTeX(stageEl), 30);
+    }
+  }
+
+  if (btnPrev) {
+    btnPrev.onclick = () => {
+      if (currentQuestionIndex > 0) {
+        currentQuestionIndex--;
+        renderSingleQuestion();
+      }
+    };
+  }
+
+  if (btnNext) {
+    btnNext.onclick = () => {
+      if (currentQuestionIndex < shuffledQuestions.length - 1) {
+        currentQuestionIndex++;
+        renderSingleQuestion();
+      }
+    };
+  }
+
+  // Render câu đầu tiên
+  renderSingleQuestion();
+
+  // Khởi tạo Module Chống Gian Lận
   activeAntiCheatInstance = new AntiCheatEngine({
     maxViolations: 3,
     gracePeriodMs: 3000,
@@ -357,7 +490,6 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
 
   const timerInterval = setInterval(() => {
     remainingSeconds--;
-
     const reachedHardClose = Boolean(closeTimeMs && Date.now() >= Number(closeTimeMs));
 
     if (remainingSeconds % 5 === 0) {
@@ -406,6 +538,7 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
       shuffledQuestions,
       activeAntiCheatInstance ? activeAntiCheatInstance.violationCount : 0
     );
+    renderSingleQuestion();
   };
 }
 
