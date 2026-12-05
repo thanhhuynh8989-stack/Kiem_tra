@@ -14,6 +14,15 @@ import {
 import { AntiCheatEngine } from './antiCheatEngine.js';
 
 let activeAntiCheatInstance = null;
+let cachedStudentExamsMeta = {};
+
+function formatVnDateTime(ms) {
+  if (!ms) return '';
+  const d = new Date(Number(ms));
+  if (isNaN(d.getTime())) return '';
+  const pad = n => String(n).padStart(2, '0');
+  return `${pad(d.getHours())}:${pad(d.getMinutes())} ${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`;
+}
 
 export function resetExamSessionState() {
   window.currentActiveAnswersForExam = {};
@@ -110,18 +119,28 @@ export function renderStudentDashboard(exams = []) {
   if (!container) return;
 
   const username = getLoggedInUsername();
+  const nowMs = Date.now();
+  cachedStudentExamsMeta = {};
+
   let html = `
     <div style="background:#fff; border:1px solid var(--border); border-radius:10px; padding:16px;">
       <h3 style="margin:0 0 12px 0; font-size: 16px; color:#0f172a;">📝 Danh Sách Bài Thi Được Gán (${exams.length})</h3>
-      <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:12px;">
+      <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:12px;">
   `;
 
   if (exams.length === 0) {
     html += '<div style="grid-column: 1/-1; text-align:center; padding:20px; color:var(--text-muted);">Hiện chưa có bài thi nào được giao.</div>';
   } else {
     exams.forEach(ex => {
+      cachedStudentExamsMeta[ex.examId] = {
+        startTime: ex.startTime || null,
+        closeTime: ex.closeTime || null
+      };
+
       const hasScore = ex.score !== null && ex.score !== undefined && ex.score !== '';
       const isCompleted = ex.isCompleted || hasScore;
+      const isNotStarted = Boolean(ex.isNotStarted || (ex.startTime && nowMs < Number(ex.startTime)));
+      const isClosed = Boolean(ex.isClosed || (ex.closeTime && nowMs > Number(ex.closeTime)));
 
       if (ex.wasReset) {
         ExamDraftManager.clearDraft(username, ex.examId);
@@ -129,20 +148,34 @@ export function renderStudentDashboard(exams = []) {
       }
 
       const draft = ExamDraftManager.getDraft(username, ex.examId) || ExamDraftManager.getDraft(username, ex.examCode);
-      const hasDraft = !isCompleted && draft && Object.keys(draft.answers || {}).length > 0;
+      const hasDraft = !isCompleted && !isClosed && draft && Object.keys(draft.answers || {}).length > 0;
+
+      let actionButtonHtml = '';
+      if (isCompleted) {
+        actionButtonHtml = `<button type="button" onclick="window.handleReviewSubmittedExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:#0d9488; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600;">👁️ Xem lại bài</button>`;
+      } else if (isClosed) {
+        actionButtonHtml = `<button type="button" disabled style="background:#cbd5e1; color:#475569; border:none; padding:6px 12px; border-radius:6px; cursor:not-allowed; font-size:12px; font-weight:600;">🔒 Đã hết hạn</button>`;
+      } else if (isNotStarted) {
+        actionButtonHtml = `<button type="button" disabled style="background:#e2e8f0; color:#64748b; border:none; padding:6px 12px; border-radius:6px; cursor:not-allowed; font-size:12px; font-weight:600;">⏳ Chưa mở đề</button>`;
+      } else {
+        actionButtonHtml = `<button type="button" onclick="window.handleStartTakeExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:${hasDraft ? '#d97706' : '#2563eb'}; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px; font-weight:600;">${hasDraft ? '✏️ Làm tiếp' : '🚀 Làm bài'}</button>`;
+      }
+
+      const borderColor = isCompleted ? '#bbf7d0' : (isClosed ? '#fecaca' : (hasDraft ? '#fde68a' : '#cbd5e1'));
 
       html += `
-        <div style="border:1px solid ${isCompleted ? '#bbf7d0' : (hasDraft ? '#fde68a' : '#cbd5e1')}; border-radius:8px; padding: 12px; display: flex; flex-direction:column; justify-content:space-between; gap:8px;">
+        <div style="border:1px solid ${borderColor}; border-radius:8px; padding: 12px; display: flex; flex-direction:column; justify-content:space-between; gap:8px; background:${isClosed && !isCompleted ? '#fef2f2' : '#fff'};">
           <div>
             <strong style="font-size:14px; color:#0f172a;">${escapeHtml(ex.title)}</strong>
-            <div style="font-size:12px; color:var(--text-muted);">Mã đề: ${escapeHtml(ex.examCode || ex.examId)} | ${ex.durationMinutes} phút</div>
+            <div style="font-size:12px; color:var(--text-muted); margin-top:2px;">Mã đề: ${escapeHtml(ex.examCode || ex.examId)} | ${ex.durationMinutes} phút</div>
+            ${ex.startTime ? `<div style="font-size:11px; color:#0369a1; margin-top:4px;">🟢 Mở đề: ${formatVnDateTime(ex.startTime)}</div>` : ''}
+            ${ex.closeTime ? `<div style="font-size:11px; color:${isClosed ? '#dc2626' : '#b45309'}; font-weight:600; margin-top:2px;">⏰ Hạn chót: ${formatVnDateTime(ex.closeTime)}</div>` : ''}
           </div>
           <div style="display: flex; justify-content:space-between; align-items:center; border-top:1px solid #f1f5f9; padding-top:8px;">
-            <span style="font-weight:700; color:${hasScore ? '#15803d' : '#94a3b8'}; font-size:14px;">${hasScore ? `${ex.score}/10` : '--'}</span>
-            ${isCompleted
-              ? `<button type="button" onclick="window.handleReviewSubmittedExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:#0d9488; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px;">👁️ Xem lại bài</button>`
-              : `<button type="button" onclick="window.handleStartTakeExam('${escapeHtml(ex.examId)}', '${escapeHtml(ex.examCode || '')}')" style="background:${hasDraft ? '#d97706' : '#2563eb'}; color:#fff; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; font-size:12px;">${hasDraft ? '✏️ Làm tiếp' : '🚀 Làm bài'}</button>`
-            }
+            <span style="font-weight:700; color:${hasScore ? '#15803d' : (isClosed ? '#dc2626' : '#94a3b8')}; font-size:13px;">
+              ${hasScore ? `${ex.score}/10` : (isClosed ? 'Quá hạn' : '--')}
+            </span>
+            ${actionButtonHtml}
           </div>
         </div>
       `;
@@ -154,6 +187,19 @@ export function renderStudentDashboard(exams = []) {
 }
 
 export async function handleStartTakeExam(examId, examCode = '') {
+  const meta = cachedStudentExamsMeta[examId] || {};
+  const nowMs = Date.now();
+
+  if (meta.startTime && nowMs < Number(meta.startTime)) {
+    alert(`⏳ Bài thi chưa đến giờ mở đề (${formatVnDateTime(meta.startTime)}).`);
+    return;
+  }
+  if (meta.closeTime && nowMs > Number(meta.closeTime)) {
+    alert(`🔒 Bài thi đã đóng vào lúc ${formatVnDateTime(meta.closeTime)}. Bạn không thể làm bài nữa!`);
+    handleLoadStudentDashboard();
+    return;
+  }
+
   if (activeAntiCheatInstance) {
     activeAntiCheatInstance.stop();
     activeAntiCheatInstance = null;
@@ -196,6 +242,18 @@ export async function handleStartTakeExam(examId, examCode = '') {
       }
     }
 
+    if (meta.closeTime) {
+      const secondsUntilClose = Math.floor((Number(meta.closeTime) - Date.now()) / 1000);
+      if (secondsUntilClose <= 0) {
+        alert('🔒 Bài thi vừa hết hạn nộp bài!');
+        handleLoadStudentDashboard();
+        return;
+      }
+      if (secondsUntilClose < initialTimeSeconds) {
+        initialTimeSeconds = secondsUntilClose;
+      }
+    }
+
     if (!shuffledLayout) {
       shuffledLayout = rawQuestions.map((q, idx) => {
         const qId = String(q.id || (idx + 1));
@@ -213,14 +271,14 @@ export async function handleStartTakeExam(examId, examCode = '') {
       shuffledLayout = shuffleArray(shuffledLayout);
     }
 
-    renderTakeExamScreen(examId, rawName, shuffledLayout, initialAnswers, initialTimeSeconds, initialViolationCount);
+    renderTakeExamScreen(examId, rawName, shuffledLayout, initialAnswers, initialTimeSeconds, initialViolationCount, meta.closeTime);
   } catch (err) {
     hideAppLoading();
     alert(`❌ Lỗi: ${err.message}`);
   }
 }
 
-export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedAnswers = {}, totalSeconds = 2700, initialViolationCount = 0) {
+export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedAnswers = {}, totalSeconds = 2700, initialViolationCount = 0, closeTimeMs = null) {
   const container = document.getElementById('studentExamContainer');
   if (!container) return;
 
@@ -233,7 +291,10 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
   let html = `
     <div class="exam-prevent-select" style="background:#fff; border-radius: 10px; padding: 16px; border:1px solid var(--border);">
       <div style="position:sticky; top: 10px; z-index: 100; background:#0f172a; color:#fff; padding: 10px 16px; border-radius:8px; display: flex; justify-content:space-between; align-items:center; margin-bottom: 16px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);">
-        <span style="font-weight:600; font-size:14px;">📄 ${escapeHtml(fileName)} <small style="color:#38bdf8; margin-left:8px;">(Đã xáo trộn)</small></span>
+        <div>
+          <span style="font-weight:600; font-size:14px;">📄 ${escapeHtml(fileName)} <small style="color:#38bdf8; margin-left:8px;">(Đã xáo trộn)</small></span>
+          ${closeTimeMs ? `<div style="font-size:11px; color:#fbbf24; margin-top:2px;">⚠️ Đóng đề tự động lúc: ${formatVnDateTime(closeTimeMs)}</div>` : ''}
+        </div>
         <div id="examTimerDisplay" style="font-size:16px; font-weight:700; color:#38bdf8;">00:00</div>
       </div>
       <div>
@@ -291,6 +352,8 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
   const timerInterval = setInterval(() => {
     remainingSeconds--;
 
+    const reachedHardClose = Boolean(closeTimeMs && Date.now() >= Number(closeTimeMs));
+
     if (remainingSeconds % 5 === 0) {
       ExamDraftManager.saveDraft(
         username,
@@ -302,10 +365,15 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
       );
     }
 
-    if (remainingSeconds <= 0) {
+    if (remainingSeconds <= 0 || reachedHardClose) {
       clearInterval(timerInterval);
-      alert('⏰ Đã hết giờ làm bài! Hệ thống đang tự động nộp bài.');
-      executeSubmitExam(examId, shuffledQuestions, currentAnswers);
+      const reasonMsg = reachedHardClose
+        ? 'Tự động nộp bài do đã đến thời gian đóng đề'
+        : 'Tự động nộp bài do hết giờ làm bài';
+      alert(reachedHardClose
+        ? '⏰ Đã chạm mốc thời gian đóng đề thi! Hệ thống đang tự động thu bài.'
+        : '⏰ Đã hết giờ làm bài! Hệ thống đang tự động nộp bài.');
+      executeSubmitExam(examId, shuffledQuestions, currentAnswers, reasonMsg, true);
       return;
     }
 
@@ -313,6 +381,7 @@ export function renderTakeExamScreen(examId, fileName, shuffledQuestions, savedA
     const secs = remainingSeconds % 60;
     if (timerEl) {
       timerEl.innerText = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      if (remainingSeconds <= 60) timerEl.style.color = '#ef4444';
     }
   }, 1000);
 
@@ -365,6 +434,10 @@ export async function executeSubmitExam(
 ) {
   showAppLoading('⏳ Đang tính điểm & gửi bài...');
 
+  const currentViolations = activeAntiCheatInstance
+    ? Number(activeAntiCheatInstance.violationCount) || 0
+    : (Number(window.violationCount) || 0);
+
   if (activeAntiCheatInstance) {
     activeAntiCheatInstance.stop();
     activeAntiCheatInstance = null;
@@ -397,10 +470,9 @@ export async function executeSubmitExam(
     });
 
     let loggedUser = getLoggedInUser() || {};
-    const violationCount = Number(window.violationCount) || 0;
     const isAutoSubmitted = customAutoSubmitted !== null
       ? Boolean(customAutoSubmitted)
-      : violationCount >= 3;
+      : currentViolations >= 3;
 
     const reason = customReason || (
       isAutoSubmitted
@@ -417,7 +489,7 @@ export async function executeSubmitExam(
       answers: cleanAnswersMap,
       totalQuestions: activeQuestions.length,
       violationInfo: {
-        violationCount: violationCount,
+        violationCount: currentViolations,
         isAutoSubmitted: isAutoSubmitted,
         reason: reason
       }
