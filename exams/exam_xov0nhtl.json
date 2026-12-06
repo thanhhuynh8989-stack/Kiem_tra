@@ -1,0 +1,909 @@
+{
+  "examId": "exam_xov0nhtl",
+  "title": "SHĐC_Bài tập về nhà_2026",
+  "durationMinutes": 50,
+  "createdBy": "thanh",
+  "createdAt": "2026-12-06T03:40:15.215Z",
+  "questions": [
+    {
+      "id": "q_1",
+      "stem": "Các bào quan của tế bào nhân thực thường được phân bố chủ yếu ở đâu?",
+      "options": [
+        "Trong nhân con của tế bào",
+        "Trong phần tế bào chất",
+        "Bên trong lục lạp",
+        "Bên trong ty thể"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_2",
+      "stem": "Đặc điểm nào là điểm khác biệt cơ bản giữa tế bào nhân sơ và tế bào nhân thực?",
+      "options": [
+        "Sự hiện diện của protein",
+        "Sự có mặt của nhân hoàn chỉnh",
+        "Sự hiện diện của màng sinh chất",
+        "Sự có mặt của phân tử DNA"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_3",
+      "stem": "Hiện tượng phân chia tế bào chất thành các xoang nội bào không xuất hiện ở nhóm sinh vật nào?",
+      "options": [
+        "Các sinh vật nhân sơ",
+        "Các sinh vật nhân chuẩn",
+        "Thực vật bậc cao",
+        "Một số thực vật bậc thấp"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_4",
+      "stem": "Nhóm sinh vật nào dưới đây không có bào quan ty thể?",
+      "options": [
+        "Các loài vi khuẩn",
+        "Các loài nấm men",
+        "Các loài thực vật",
+        "Các loài động vật"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_5",
+      "stem": "Chất nào sau đây không phải là thành phần cấu tạo thông thường của màng sinh chất?",
+      "options": [
+        "Phospholipid",
+        "Cholesterol",
+        "Glycolipid",
+        "Proline"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_6",
+      "stem": "Thực bào và ẩm bào là hai hình thức thuộc quá trình vận chuyển nào?",
+      "options": [
+        "Vận chuyển thụ động",
+        "Nhập bào",
+        "Vận chuyển chủ động qua bơm",
+        "Khuếch tán đơn giản"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_7",
+      "stem": "Phát biểu nào sau đây không chính xác khi mô tả tế bào nhân sơ?",
+      "options": [
+        "Vật chất di truyền được chứa trong nhân có màng bao",
+        "DNA là vật chất lưu giữ thông tin di truyền",
+        "Tế bào có thể khác nhau về hình dạng và kích thước",
+        "Phần lớn sinh vật nhân sơ có cấu tạo đơn bào"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_8",
+      "stem": "Nhận định nào sau đây không đúng về ty thể?",
+      "options": [
+        "Ty thể được bao bọc bởi hai lớp màng",
+        "Ty thể có hệ gene riêng",
+        "Ty thể có nguồn gốc tiến hóa liên quan đến vi khuẩn",
+        "Ty thể chỉ hiện diện trong tế bào động vật"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_9",
+      "stem": "Đặc điểm nào sau đây không đúng về lục lạp?",
+      "options": [
+        "Lục lạp được bao bọc bởi hai lớp màng",
+        "Lục lạp chứa DNA riêng",
+        "Lục lạp có nguồn gốc tiến hóa từ vi khuẩn",
+        "Lục lạp có mặt trong mọi tế bào nhân chuẩn"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_10",
+      "stem": "Chức năng quan trọng nhất của màng sinh chất là gì?",
+      "options": [
+        "Chống hoàn toàn áp suất thẩm thấu bên ngoài",
+        "Điều hòa trao đổi chất và thông tin với môi trường",
+        "Tạo bộ khung cứng chắc cho toàn bộ tế bào",
+        "Quyết định trực tiếp mọi hoạt động di truyền"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_11",
+      "stem": "Thành phần nào chiếm tỷ lệ chủ yếu trong thành tế bào vi khuẩn Gram dương?",
+      "options": [
+        "Lớp phospholipid kép",
+        "Lớp peptidoglycan dày",
+        "Lớp lipopolysaccharide",
+        "Lớp cellulose bao ngoài"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_12",
+      "stem": "Đặc điểm nào không phù hợp với vùng nhân của tế bào nhân sơ?",
+      "options": [
+        "Không được bao bọc bởi màng nhân",
+        "DNA thường tồn tại ở dạng xoắn kép",
+        "DNA luôn liên kết với protein histone như ở nhân thực",
+        "Vùng nhân chứa thông tin di truyền của tế bào"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_13",
+      "stem": "Phát biểu nào sau đây không đúng về bao nhầy của vi khuẩn?",
+      "options": [
+        "Bao nhầy có ở tất cả các loài vi khuẩn",
+        "Bao nhầy có thể có độ dày khác nhau",
+        "Bao nhầy thường chứa nhiều polysaccharide",
+        "Bao nhầy có thể tạo thành lớp vật chất dạng keo"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_14",
+      "stem": "Thành phần lipid nào giữ vai trò chủ yếu tạo nên lớp kép của màng sinh chất?",
+      "options": [
+        "Triglyceride",
+        "Phospholipid",
+        "Steroid tự do",
+        "Sáp sinh học"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_15",
+      "stem": "Trong tế bào nhân thực, ribosome thường tập trung với mật độ cao ở cấu trúc nào?",
+      "options": [
+        "Màng ngoài của ty thể",
+        "Màng của nhân con",
+        "Lưới nội chất có hạt",
+        "Khoang bên trong lysosome"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_16",
+      "stem": "Tập hợp nào mô tả đầy đủ các thành phần cấu trúc chính của nhân tế bào nhân thực?",
+      "options": [
+        "Màng nhân, dịch nhân, nhiễm sắc thể và hạch nhân",
+        "Màng nhân, tế bào chất, ribosome và trung thể",
+        "Lỗ nhân, lysosome, nhiễm sắc thể và bộ máy Golgi",
+        "Dịch nhân, ty thể, hạch nhân và lục lạp"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_17",
+      "stem": "Các nếp gấp của màng trong ty thể có ý nghĩa chủ yếu nào?",
+      "options": [
+        "Làm tăng diện tích bề mặt màng trong",
+        "Giúp DNA ty thể di chuyển ra ngoài",
+        "Làm giảm số lượng enzyme hô hấp",
+        "Ngăn cản sự trao đổi chất qua màng"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_18",
+      "stem": "Bào quan nào được xem là trung tâm chuyển hóa năng lượng và cung cấp phần lớn ATP cho tế bào?",
+      "options": [
+        "Lysosome",
+        "Lưới nội chất hạt",
+        "Ty thể",
+        "Bộ máy Golgi"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_19",
+      "stem": "Tế bào nào thường có số lượng ty thể lớn do nhu cầu năng lượng cao?",
+      "options": [
+        "Tế bào có hoạt động trao đổi chất mạnh",
+        "Tế bào đang ở trạng thái nghỉ lâu dài",
+        "Tế bào có tốc độ chuyển hóa rất thấp",
+        "Tế bào đã mất khả năng hoạt động"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_20",
+      "stem": "Chất nào sau đây khó đi qua lớp phospholipid kép bằng khuếch tán đơn giản?",
+      "options": [
+        "Nước",
+        "Khí carbon dioxide",
+        "Glucose",
+        "Khí oxygen"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_21",
+      "stem": "Enzyme amylase xúc tác phân giải chủ yếu loại cơ chất nào?",
+      "options": [
+        "Protein",
+        "Lipid",
+        "Tinh bột",
+        "Steroid"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_22",
+      "stem": "Những sản phẩm trực tiếp chủ yếu của pha sáng quang hợp là gì?",
+      "options": [
+        "ATP, NADPH và oxygen",
+        "ATP, NADP+ và carbon dioxide",
+        "NADPH, carbon dioxide và glucose",
+        "ATP, glucose và nước"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_23",
+      "stem": "Ở tế bào nhân thực, quá trình lên men thường diễn ra tại vị trí nào?",
+      "options": [
+        "Chất nền ty thể",
+        "Tế bào chất",
+        "Màng lưới nội chất",
+        "Chất nền lục lạp"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_24",
+      "stem": "Phản ứng sáng của quang hợp diễn ra chủ yếu ở cấu trúc nào của lục lạp?",
+      "options": [
+        "Hệ thống màng thylakoid xếp thành grana",
+        "Chất nền stroma của lục lạp",
+        "Màng ngoài bao bọc lục lạp",
+        "Khoang giữa hai lớp màng lục lạp"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_25",
+      "stem": "Lục lạp của tế bào thực vật được bao bọc bởi bao nhiêu lớp màng?",
+      "options": [
+        "Một lớp màng",
+        "Hai lớp màng",
+        "Ba lớp màng",
+        "Bốn lớp màng"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_26",
+      "stem": "Ở tế bào nhân thực, bào quan giữ vai trò chủ yếu trong hô hấp hiếu khí là gì?",
+      "options": [
+        "Lục lạp",
+        "Lưới nội chất",
+        "Ty thể",
+        "Nhân tế bào"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_27",
+      "stem": "Phân tử nào được xem là đồng tiền năng lượng phổ biến của tế bào?",
+      "options": [
+        "Protein",
+        "Lipid",
+        "ATP",
+        "Carbohydrate"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_28",
+      "stem": "Trong các phản ứng oxy hóa sinh học, NAD+ chủ yếu đảm nhiệm vai trò nào?",
+      "options": [
+        "Nhận electron và hydrogen trong phản ứng oxy hóa",
+        "Cung cấp trực tiếp oxygen cho phản ứng khử",
+        "Phân giải nước để giải phóng proton",
+        "Vận chuyển glucose qua màng tế bào"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_29",
+      "stem": "Pha sáng của quang hợp tạo ra chất khử nào để cung cấp cho pha tối?",
+      "options": [
+        "NADPH",
+        "NADH",
+        "FADH2",
+        "FMNH2"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_30",
+      "stem": "Khí khổng ở lá cây đảm nhiệm chức năng sinh lý chủ yếu nào?",
+      "options": [
+        "Điều hòa trao đổi khí giữa lá và môi trường",
+        "Hấp thu trực tiếp muối khoáng từ đất",
+        "Vận chuyển đường từ rễ lên thân",
+        "Thu nhận và chuyển hóa ánh sáng mặt trời"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_31",
+      "stem": "Có tất cả bao nhiêu bộ ba mã di truyền có thể được hình thành từ bốn loại nucleotide?",
+      "options": [
+        "60 bộ ba",
+        "62 bộ ba",
+        "64 bộ ba",
+        "66 bộ ba"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_32",
+      "stem": "Bộ ba đối mã trên tRNA có chức năng chủ yếu nào trong quá trình dịch mã?",
+      "options": [
+        "Mang amino acid đã hoạt hóa đến ribosome",
+        "Nhận biết codon tương ứng trên mRNA",
+        "Cung cấp năng lượng cho liên kết peptide",
+        "Xúc tác nối các amino acid thành chuỗi"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_33",
+      "stem": "Theo nội dung tài liệu, trung thể được nhân đôi ở giai đoạn nào của chu kỳ tế bào?",
+      "options": [
+        "Kỳ trung gian",
+        "Kỳ cuối",
+        "Kỳ giữa",
+        "Kỳ đầu"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_34",
+      "stem": "Cấu trúc bậc một của phân tử DNA được xác định bởi yếu tố nào?",
+      "options": [
+        "Số lượng và trình tự các nucleotide",
+        "Tỷ lệ giữa các loại protein liên kết",
+        "Số lượng liên kết hydro trong toàn phân tử",
+        "Chiều xoắn và đường kính của phân tử"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_35",
+      "stem": "Enzyme nào có chức năng nối các đoạn Okazaki trên mạch DNA mới tổng hợp?",
+      "options": [
+        "DNA polymerase",
+        "RNA polymerase",
+        "DNA ligase",
+        "RNA primase"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_36",
+      "stem": "Bộ ba nào thường đóng vai trò mã khởi đầu trong quá trình dịch mã?",
+      "options": [
+        "ATG trên DNA hoặc AUG trên mRNA",
+        "TAA trên DNA hoặc UAA trên mRNA",
+        "TGA trên DNA hoặc UGA trên mRNA",
+        "GGA trên DNA hoặc GGA trên mRNA"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_37",
+      "stem": "Cho một mạch DNA có trình tự 3’-ATTCGCTAT-5’. Trình tự mạch bổ sung là gì?",
+      "options": [
+        "5’-TAAGCGATA-3’",
+        "3’-TAAGCGATA-5’",
+        "5’-GACGCGATA-3’",
+        "3’-GACGCGATA-5’"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_38",
+      "stem": "Trong di truyền học, đặc điểm biểu hiện ra bên ngoài hoặc có thể quan sát được của cơ thể được gọi là gì?",
+      "options": [
+        "Kiểu gene",
+        "Kiểu hình",
+        "Allele",
+        "Kiểu dị hợp"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_39",
+      "stem": "Kiểu gene nào dưới đây biểu thị cơ thể dị hợp tử về một cặp allele?",
+      "options": [
+        "Bb",
+        "BB",
+        "bb",
+        "b"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_40",
+      "stem": "Hội chứng Klinefelter ở người thường liên quan đến bộ nhiễm sắc thể giới tính nào?",
+      "options": [
+        "YYY",
+        "XYY",
+        "XXX",
+        "XXY"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_41",
+      "stem": "Hội chứng Down thường phát sinh do dạng đột biến số lượng nhiễm sắc thể nào?",
+      "options": [
+        "Thiếu một nhiễm sắc thể ở cặp 21",
+        "Thừa một nhiễm sắc thể ở cặp 21",
+        "Thiếu cả hai nhiễm sắc thể ở cặp 21",
+        "Trao đổi chéo bất thường ở cặp 21"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_42",
+      "stem": "Phát biểu nào sau đây không đúng về kết quả của nguyên phân?",
+      "options": [
+        "Quá trình gồm bốn kỳ phân bào chính",
+        "Nhiễm sắc thể xếp trên mặt phẳng xích đạo ở kỳ giữa",
+        "Nguyên phân xảy ra ở tế bào sinh dưỡng",
+        "Hai tế bào con có số nhiễm sắc thể giảm một nửa"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_43",
+      "stem": "Nhiễm sắc thể co xoắn rõ và xếp thành một hàng trên mặt phẳng xích đạo ở kỳ nào?",
+      "options": [
+        "Kỳ đầu",
+        "Kỳ sau",
+        "Kỳ giữa",
+        "Kỳ cuối"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_44",
+      "stem": "Đặc điểm nào sau đây không phải là tính chất của gene?",
+      "options": [
+        "Gene được cấu tạo từ các nucleotide",
+        "Gene có khả năng tự nhân đôi",
+        "Gene là đơn vị cơ bản mang thông tin di truyền",
+        "Gene hoàn toàn không có khả năng bị đột biến"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_45",
+      "stem": "Ở người, quá trình giảm phân tạo giao tử nữ diễn ra tại cơ quan nào?",
+      "options": [
+        "Buồng trứng",
+        "Gan",
+        "Thận",
+        "Tử cung"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_46",
+      "stem": "Sự tiếp hợp và trao đổi chéo giữa các nhiễm sắc thể tương đồng diễn ra ở giai đoạn nào?",
+      "options": [
+        "Kỳ giữa II",
+        "Kỳ đầu I",
+        "Kỳ đầu II",
+        "Kỳ giữa I"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_47",
+      "stem": "Trong tái bản DNA, enzyme nào có nhiệm vụ tháo xoắn phân tử DNA tại chạc tái bản?",
+      "options": [
+        "RNA polymerase",
+        "SSB",
+        "Helicase",
+        "DNA ligase"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_48",
+      "stem": "Đặc điểm nào không đúng với quá trình tái bản DNA?",
+      "options": [
+        "Hai mạch khuôn đều được sử dụng để tổng hợp mạch mới",
+        "Quá trình cần sự tham gia của nhiều enzyme",
+        "Một mạch mới được tổng hợp liên tục, mạch còn lại gián đoạn",
+        "Hai mạch DNA khuôn không cần tách rời vẫn có thể được sao chép"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_49",
+      "stem": "Enzyme nào trực tiếp xúc tác tổng hợp các mạch DNA mới tại chạc tái bản?",
+      "options": [
+        "Helicase",
+        "SSB",
+        "RNA primase",
+        "DNA polymerase"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_50",
+      "stem": "Trong tế bào nhân sơ, một đơn vị tái bản DNA được gọi bằng thuật ngữ nào?",
+      "options": [
+        "Ori",
+        "Replicon",
+        "Chạc tái bản",
+        "Đoạn Okazaki"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    }
+  ]
+}
