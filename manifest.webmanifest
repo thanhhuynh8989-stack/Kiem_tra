@@ -1,7 +1,7 @@
 {
-  "name": "Tên đầy đủ của web app",
-  "short_name": "Web app",
-  "description": "Mô tả ngắn về web app của bạn",
+  "name": "Kiểm tra chống gian lận",
+  "short_name": "Anti_Cheating_Test",
+  "description": "Ứng dụng hỗ trợ kiểm tra câu hỏi bằng AI và giám sát quá trình làm bài của Thí sinh, chống gian lận khi sử dụng AI",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
