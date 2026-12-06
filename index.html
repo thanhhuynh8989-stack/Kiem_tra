@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hệ Thống Thi Trực Tuyến AI - Server-Side Grading</title>
 
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#111111">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Anti_Cheating_Test">
+
   <!-- CSS Styling & KaTeX Math Rendering -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
 
@@ -360,5 +365,10 @@
   <div id="appGlobalLoader" style="display: none;"></div>
 
   <script type="module" src="src/app.js"></script>
+
+  <script type="module">
+    import { initPWAInstall } from '/pwa-install.js';
+    initPWAInstall({ appName: 'Anti_Cheating_Test' });
+  </script>
 </body>
 </html>
