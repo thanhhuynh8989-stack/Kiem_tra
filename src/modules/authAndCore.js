@@ -470,6 +470,26 @@ export function togglePasswordVisibility(inputId, iconElement) {
 // =========================================================================
 // 7. XỬ LÝ ĐĂNG KÝ GIẢNG VIÊN VÀ MÃ OTP
 // =========================================================================
+
+/**
+ * Kiểm tra định dạng email hợp lệ và thuộc tên miền giáo dục (.edu hoặc .edu.xx)
+ */
+function isValidEduEmail(email) {
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) return false;
+
+  const domain = email.split('@')[1].toLowerCase();
+  // Chấp nhận tên miền kết thúc bằng .edu (vd: @harvard.edu) hoặc chứa .edu. (vd: @dut.udn.edu.vn)
+  return domain.endsWith('.edu') || domain.includes('.edu.');
+}
+
+function showNonEduAlert() {
+  alert(
+    '⚠️ Hệ thống chỉ hỗ trợ tự động đăng ký bằng Email giáo dục (đuôi .edu hoặc .edu.vn)!\n\n' +
+    'Nếu bạn chưa có email giáo dục, vui lòng liên hệ trực tiếp tác giả qua email: thanhhuynh8989@gmail.com để được hỗ trợ cấp tài khoản.'
+  );
+}
+
 export function openRegisterLecturerModal() {
   const modal = document.getElementById('registerModal');
   if (modal) modal.style.display = 'flex';
@@ -482,10 +502,21 @@ export function closeRegisterModal() {
 
 export async function sendRegisterOTP() {
   const username = document.getElementById('regUser')?.value.trim();
+  const password = document.getElementById('regPass')?.value.trim();
+  const fullName = document.getElementById('regFullName')?.value.trim();
+  const phone = document.getElementById('regPhone')?.value.trim();
   const email = document.getElementById('regEmail')?.value.trim();
 
-  if (!username || !email) {
-    alert('Vui lòng nhập Tên đăng nhập và Email trước khi nhận OTP!');
+  // 1. Yêu cầu điền đầy đủ thông tin cá nhân trước khi lấy mã OTP
+  if (!username || !password || !fullName || !phone || !email) {
+    alert('⚠️ Vui lòng điền đầy đủ tất cả thông tin (Tên đăng nhập, Mật khẩu, Họ tên, Số điện thoại và Email) trước khi nhận mã OTP!');
+    return;
+  }
+
+  // 2. Kiểm tra tên miền email giáo dục
+  if (!isValidEduEmail(email)) {
+    showNonEduAlert();
+    document.getElementById('regEmail')?.focus();
     return;
   }
 
@@ -508,13 +539,58 @@ export async function submitLecturerRegistration() {
   const email = document.getElementById('regEmail')?.value.trim();
   const otp = document.getElementById('regOTP')?.value.trim();
 
+  // 1. Kiểm tra điền đầy đủ toàn bộ các trường
+  if (!username || !password || !fullName || !phone || !email || !otp) {
+    alert('⚠️ Vui lòng điền đầy đủ tất cả các trường thông tin (bao gồm cả Số điện thoại và Mã OTP)!');
+    return;
+  }
+
+  // 2. Kiểm tra độ dài mật khẩu & định dạng số điện thoại cơ bản
+  if (password.length < 6) {
+    alert('⚠️ Mật khẩu phải có ít nhất 6 ký tự!');
+    document.getElementById('regPass')?.focus();
+    return;
+  }
+
+  if (!/^[0-9+\-\s]{8,15}$/.test(phone)) {
+    alert('⚠️ Số điện thoại không hợp lệ!');
+    document.getElementById('regPhone')?.focus();
+    return;
+  }
+
+  // 3. Chốt chặn kiểm tra email giáo dục lần 2 trước khi gọi API tạo tài khoản
+  if (!isValidEduEmail(email)) {
+    showNonEduAlert();
+    document.getElementById('regEmail')?.focus();
+    return;
+  }
+
+  // 4. Kiểm tra định dạng OTP 6 chữ số
+  if (!/^\d{6}$/.test(otp)) {
+    alert('⚠️ Mã OTP phải gồm đúng 6 chữ số!');
+    document.getElementById('regOTP')?.focus();
+    return;
+  }
+
   showAppLoading('⏳ Đang xác thực và tạo tài khoản...');
   try {
     const res = await appsScriptService.request('REGISTER_LECTURER', {
-      username, password, fullName, phone, email, otp
+      username,
+      password,
+      fullName,
+      phone,
+      email,
+      otp
     });
     hideAppLoading();
     alert(res.message);
+
+    // Xóa trắng form sau khi đăng ký thành công
+    ['regUser', 'regPass', 'regFullName', 'regPhone', 'regEmail', 'regOTP'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.value = '';
+    });
+
     closeRegisterModal();
   } catch (err) {
     hideAppLoading();
