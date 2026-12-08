@@ -1,0 +1,909 @@
+{
+  "examId": "exam_wlkmuq92",
+  "title": "SHĐC_Bài tập về nhà_2",
+  "durationMinutes": 50,
+  "createdBy": "thanh",
+  "createdAt": "2026-12-08T01:37:51.915Z",
+  "questions": [
+    {
+      "id": "q_1",
+      "stem": "Theo phương pháp nhuộm Gram, vi khuẩn Gram dương thường có màu nào sau khi nhuộm?",
+      "options": [
+        "Đỏ hồng",
+        "Xanh tím",
+        "Vàng",
+        "Không màu"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_2",
+      "stem": "Thành phần nào tạo nên lớp thành tế bào dày đặc trưng của vi khuẩn Gram dương?",
+      "options": [
+        "Lipopolysaccharide",
+        "Cellulose",
+        "Peptidoglycan",
+        "Phospholipid"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_3",
+      "stem": "Ở vi khuẩn, cấu trúc bao nhầy thường có thành phần hóa học chủ yếu là gì?",
+      "options": [
+        "Polysaccharide",
+        "DNA",
+        "Phospholipid kép",
+        "Peptidoglycan"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_4",
+      "stem": "Chức năng nào có thể được thực hiện bởi bao nhầy của một số vi khuẩn?",
+      "options": [
+        "Tổng hợp ATP trong hô hấp hiếu khí",
+        "Tham gia hình thành thoi phân bào",
+        "Tổng hợp protein",
+        "Bảo vệ và hỗ trợ bám dính vào giá thể"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_5",
+      "stem": "Ribosome của vi khuẩn E. coli có hệ số lắng là bao nhiêu?",
+      "options": [
+        "60S",
+        "70S",
+        "80S",
+        "90S"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_6",
+      "stem": "Hai tiểu đơn vị cấu tạo nên ribosome của sinh vật nhân sơ có hệ số lắng lần lượt là:",
+      "options": [
+        "40S và 60S",
+        "40S và 50S",
+        "30S và 50S",
+        "30S và 60S"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_7",
+      "stem": "Thành phần nào kết hợp với protein để tạo nên ribosome?",
+      "options": [
+        "rRNA",
+        "mRNA",
+        "tRNA",
+        "DNA"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_8",
+      "stem": "Ở tế bào nhân sơ, hầu hết chức năng tương tự hoạt động của ty thể, lục lạp và bộ máy Golgi được thực hiện chủ yếu ở đâu?",
+      "options": [
+        "Nhân tế bào",
+        "Bộ máy Golgi",
+        "Màng sinh chất",
+        "Tế bào chất"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_9",
+      "stem": "Hiện tượng co nguyên sinh ở tế bào thực vật thường xảy ra khi tế bào được đặt trong môi trường nào?",
+      "options": [
+        "Nhược trương",
+        "Ưu trương",
+        "Đẳng trương",
+        "Có nồng độ chất tan bằng không"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_10",
+      "stem": "Dung dịch NaCl có nồng độ nào thường được xem là đẳng trương với hồng cầu người?",
+      "options": [
+        "0,09%",
+        "0,5%",
+        "0,9%",
+        "9,0%"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_11",
+      "stem": "Khi tế bào động vật được đặt trong môi trường nhược trương, hiện tượng nào có thể xảy ra do nước đi vào tế bào?",
+      "options": [
+        "Co nguyên sinh",
+        "Tan bào",
+        "Mất nước",
+        "Ngừng hoàn toàn trao đổi chất"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_12",
+      "stem": "Yếu tố nào sau đây không chi phối trực tiếp khả năng vận chuyển thụ động của một chất qua màng?",
+      "options": [
+        "Gradient nồng độ",
+        "Kích thước phân tử",
+        "Tính chất của phân tử",
+        "Nguồn năng lượng ATP"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_13",
+      "stem": "Coenzyme thường có nguồn gốc hoặc bản chất liên quan đến nhóm chất nào?",
+      "options": [
+        "Vitamin",
+        "Polysaccharide",
+        "Triglyceride",
+        "DNA"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_14",
+      "stem": "Một enzyme hoàn chỉnh gồm apoenzyme kết hợp với coenzyme được gọi là gì?",
+      "options": [
+        "Cơ chất",
+        "Holoenzyme",
+        "Sản phẩm enzyme",
+        "Chất ức chế"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_15",
+      "stem": "Enzyme xúc tác phản ứng bằng cách tác động chủ yếu lên yếu tố nào?",
+      "options": [
+        "Làm tăng năng lượng hoạt hóa",
+        "Làm thay đổi cân bằng phản ứng",
+        "Làm giảm năng lượng hoạt hóa",
+        "Làm tăng nhiệt độ môi trường"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_16",
+      "stem": "Lipase là enzyme xúc tác phân giải nhóm hợp chất nào?",
+      "options": [
+        "Tinh bột",
+        "Protein",
+        "Lipid",
+        "Acid nucleic"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_17",
+      "stem": "Trong quá trình đường phân, một phân tử glucose tạo ra ròng bao nhiêu phân tử ATP?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_18",
+      "stem": "Từ một phân tử glucose, đường phân tạo ra bao nhiêu phân tử NADH?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_19",
+      "stem": "Theo cách tính trong ngân hàng câu hỏi gốc, chu trình Krebs tạo ra bao nhiêu phân tử ATP?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_20",
+      "stem": "Đặc điểm nào phân biệt rõ hiệu quả năng lượng của hô hấp hiếu khí với lên men?",
+      "options": [
+        "Hai quá trình tạo lượng ATP như nhau",
+        "Hô hấp hiếu khí tạo ít ATP hơn lên men",
+        "Lên men luôn cần oxygen",
+        "Hô hấp hiếu khí tạo nhiều ATP hơn"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_21",
+      "stem": "Chất nào sau đây không phải là sản phẩm được nêu của hô hấp hiếu khí?",
+      "options": [
+        "Carbon dioxide",
+        "Nước",
+        "ATP",
+        "Glycerol"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_22",
+      "stem": "Trong tế bào vi khuẩn, chu trình Krebs có thể diễn ra ở đâu?",
+      "options": [
+        "Tế bào chất",
+        "Nhân",
+        "Lysosome",
+        "Lục lạp"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_23",
+      "stem": "Phát biểu nào mô tả đúng nhất vai trò của sắc tố chlorophyll trong quang hợp?",
+      "options": [
+        "Hấp thụ năng lượng ánh sáng",
+        "Phân giải tinh bột",
+        "Vận chuyển nước trong mạch gỗ",
+        "Tổng hợp trực tiếp amino acid"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_24",
+      "stem": "Nhóm sắc tố quang hợp nào thường có nhiều ở tảo và một số thực vật bậc thấp?",
+      "options": [
+        "Anthocyanin",
+        "Phycobilin",
+        "Melanin",
+        "Hemoglobin"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_25",
+      "stem": "Sắc tố nào dưới đây không được xếp vào nhóm sắc tố tham gia quang hợp trong nội dung ngân hàng câu hỏi?",
+      "options": [
+        "Chlorophyll",
+        "Carotenoid",
+        "Phycobilin",
+        "Anthocyanin"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_26",
+      "stem": "Trong quang hợp, phân tử oxygen được giải phóng có nguồn gốc trực tiếp từ quá trình nào?",
+      "options": [
+        "Khử carbon dioxide",
+        "Quang phân ly nước",
+        "Phân giải glucose",
+        "Cố định nitrogen"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_27",
+      "stem": "Chất nào được tách ra khỏi chu trình Calvin để góp phần khởi đầu quá trình tổng hợp glucose?",
+      "options": [
+        "PGA",
+        "RuBP",
+        "G3P",
+        "Malate"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_28",
+      "stem": "Pha sáng cung cấp cho pha tối những sản phẩm nào được sử dụng trong quá trình cố định và khử carbon?",
+      "options": [
+        "Oxygen và nước",
+        "ATP và NADPH",
+        "Glucose và oxygen",
+        "Carbon dioxide và NADP+"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_29",
+      "stem": "Ở thực vật, nhóm tế bào nào của lá thường diễn ra quang hợp mạnh nhất?",
+      "options": [
+        "Tế bào mô giậu",
+        "Tế bào biểu bì mặt trên",
+        "Tế bào biểu bì mặt dưới",
+        "Tế bào khí khổng"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_30",
+      "stem": "Phosphoryl hóa không vòng trong pha sáng gắn với hiện tượng nào?",
+      "options": [
+        "Tạo oxygen do quang phân ly nước",
+        "Tạo glycerol",
+        "Phân giải pyruvate",
+        "Tổng hợp acid lactic"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_31",
+      "stem": "Bộ nhiễm sắc thể đơn bội của một loài thường được ký hiệu bằng ký hiệu nào?",
+      "options": [
+        "2n",
+        "3n",
+        "4n",
+        "n"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_32",
+      "stem": "Thể tam nhiễm có bộ nhiễm sắc thể được biểu diễn bằng công thức nào?",
+      "options": [
+        "2n + 1",
+        "2n - 1",
+        "3n",
+        "2n - 2"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_33",
+      "stem": "Sự thay đổi làm tăng hoặc giảm nguyên cả bộ nhiễm sắc thể được xếp vào dạng biến đổi nào?",
+      "options": [
+        "Đột biến gene",
+        "Đa bội",
+        "Lệch bội",
+        "Đột biến cấu trúc nhiễm sắc thể"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_34",
+      "stem": "Trong pha G1 của chu kỳ tế bào, tế bào tăng trưởng chủ yếu thông qua quá trình tổng hợp nào?",
+      "options": [
+        "RNA và protein",
+        "DNA và lipid",
+        "DNA và RNA",
+        "Cellulose và tinh bột"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_35",
+      "stem": "Phương thức phân bào tạo giao tử ở các cơ thể sinh sản hữu tính là gì?",
+      "options": [
+        "Nguyên phân",
+        "Trực phân",
+        "Giảm phân",
+        "Phân đôi"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_36",
+      "stem": "Nhiễm sắc thể ở sinh vật nhân thực được cấu tạo chủ yếu từ những thành phần nào?",
+      "options": [
+        "RNA và lipid",
+        "DNA và protein",
+        "DNA và cellulose",
+        "Protein và polysaccharide"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_37",
+      "stem": "Enzyme nào tham gia tổng hợp đoạn mồi trong quá trình tái bản DNA?",
+      "options": [
+        "Helicase",
+        "DNA ligase",
+        "Primase",
+        "SSB"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_38",
+      "stem": "Plasmid của vi khuẩn thường có đặc điểm cấu trúc nào?",
+      "options": [
+        "DNA mạch đơn dạng thẳng gắn với histone",
+        "DNA mạch kép dạng vòng, tồn tại độc lập với DNA hệ gene",
+        "RNA mạch kép nằm trong nhân",
+        "Protein vòng tự nhân đôi"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_39",
+      "stem": "Trong quá trình tái bản DNA, enzyme nào tham gia sửa sai bằng hoạt tính hiệu đính?",
+      "options": [
+        "Helicase",
+        "SSB",
+        "RNA polymerase",
+        "DNA polymerase"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_40",
+      "stem": "Hiện tượng thoái hóa của mã di truyền được hiểu là gì?",
+      "options": [
+        "Một codon mã hóa nhiều amino acid",
+        "Nhiều codon khác nhau có thể cùng mã hóa một amino acid",
+        "Mỗi amino acid chỉ có một codon",
+        "Codon kết thúc mã hóa amino acid"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_41",
+      "stem": "Bộ ba nào dưới đây là bộ ba kết thúc trong mã di truyền trên mRNA?",
+      "options": [
+        "AUG",
+        "UGG",
+        "UAA",
+        "GCU"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_42",
+      "stem": "Phân tử RNA nào đảm nhiệm vai trò truyền đạt thông tin di truyền từ DNA đến ribosome?",
+      "options": [
+        "mRNA",
+        "tRNA",
+        "rRNA",
+        "snRNA"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_43",
+      "stem": "Đơn vị cấu trúc cơ bản của nhiễm sắc thể ở sinh vật nhân thực gồm DNA liên kết với loại phân tử nào?",
+      "options": [
+        "Protein",
+        "Cellulose",
+        "Triglyceride",
+        "Glycogen"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_44",
+      "stem": "Bộ nhiễm sắc thể của phần lớn vi khuẩn được mô tả là thuộc dạng nào?",
+      "options": [
+        "Đơn bội",
+        "Lưỡng bội",
+        "Tam bội",
+        "Tứ bội"
+      ],
+      "correctAnswer": 0,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_45",
+      "stem": "Amino acid nào được mã khởi đầu AUG mã hóa trong quá trình dịch mã?",
+      "options": [
+        "Proline",
+        "Valine",
+        "Methionine",
+        "Glycine"
+      ],
+      "correctAnswer": 2,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_46",
+      "stem": "Đường deoxyribose là thành phần đường đặc trưng của phân tử nào?",
+      "options": [
+        "RNA",
+        "DNA",
+        "Protein",
+        "Lipid"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_47",
+      "stem": "Theo mô hình DNA dạng B của Watson và Crick, chiều dài một chu kỳ xoắn xấp xỉ bao nhiêu angstrom?",
+      "options": [
+        "31 Å",
+        "32 Å",
+        "33 Å",
+        "34 Å"
+      ],
+      "correctAnswer": 3,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_48",
+      "stem": "Mã di truyền là một đơn vị gồm bao nhiêu nucleotide liên tiếp?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_49",
+      "stem": "Các nucleotide trên cùng một mạch DNA được nối với nhau bằng loại liên kết nào?",
+      "options": [
+        "Liên kết hydrogen",
+        "Liên kết phosphodiester",
+        "Liên kết ion",
+        "Liên kết peptide"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    },
+    {
+      "id": "q_50",
+      "stem": "Trong phân tử DNA, một cặp base A–T được giữ với nhau bằng bao nhiêu liên kết hydrogen?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "hasImage": false,
+      "imageUrl": null,
+      "originalOptionCount": 4,
+      "flags": {
+        "needsUserConfirmation": true,
+        "note": "🤖 AI (gemini-3.5-flash) đã sinh bổ sung phương án/đáp án. Giảng viên vui lòng rà soát lại."
+      }
+    }
+  ]
+}
